@@ -1,0 +1,2681 @@
+
+DESKTOP-CAITCBH
+
+"Computer Name:","DESKTOP-CAITCBH"
+"Computer Description:",""
+"Computer Brand Name:","HP HP Pro Tower 280 G9 E PCI Desktop PC"
+"Operating System:","Microsoft Windows 11 Home Single Language (x64) Build 26200.8457 (25H2)"
+"UEFI Boot:","Present"
+"Secure Boot:","Enabled"
+"Hypervisor-protected Code Integrity (HVCI):","Enabled"
+"Current User Name:","piche"
+"Virtual Machine Warning:","Microsoft Hyper-V is active. Some results may not reflect real hardware !"
+
+Central Processor(s)
+
+"Number Of Processor Packages (Physical):","1"
+"Number Of Processor Cores:","20"
+"Number Of Logical Processors:","28"
+
+Intel Core i7-14700
+
+"Processor Name:","Intel Core i7-14700"
+"Original Processor Frequency:","2100.0 MHz"
+"Original Processor Frequency [MHz]:","2100"
+"CPU ID:","000B0671"
+"CPU Brand Name:","Intel(R) Core(TM) i7-14700"
+"CPU Vendor:","GenuineIntel"
+"CPU Stepping:","B0"
+"CPU Code Name:","Raptor Lake-S Refr."
+"CPU Technology:","Intel 7"
+"CPU S-Spec:","SRN40"
+"CPU Thermal Design Power (TDP):","65.0 W"
+"CPU VR Thermal Design Current (TDC):","100.0 A"
+"CPU Power Limits (Max):","Power = Unlimited, Time = Unlimited"
+"CPU Power Limit 1 (Long Duration)/Processor Base Power (PBP):","Power = 65.00 W, Time = 28.00 sec [Unlocked]"
+"CPU Power Limit 2 (Short Duration)/Maximum Turbo Power (MTP):","Power = 122.00 W, Time = 2.44 ms [Unlocked]"
+"CPU Power Limit 4 (PL4):","174.0 W"
+"CPU Max. Junction Temperature (Tj,max):","100 °C"
+"CPU Type:","Production Unit"
+"CPU Platform:","Socket V (LGA1700)"
+"Microcode Update Revision:","12F"
+"Number of CPU Cores:","8 x Performance, 12 x Efficient"
+"Number of Logical CPUs:","16 x Performance, 12 x Efficient"
+"CPU LFM (Minimum):","800.0 MHz = 8 x 100.0 MHz"
+"CPU HFM (Base):","2100.0 MHz = 21 x 100.0 MHz"
+"CPU Turbo Max:","5400.0 MHz = 54 x 100.0 MHz [Unlocked]"
+"Turbo Ratio Limits (P-cores) - IA/SSE:","54x (1-2c), 53x (3-8c)"
+"Turbo Ratio Limits (E-cores):","42x (1-12c)"
+"Turbo Ratio Limits - AVX2, Resolved:","54x (1-2c), 53x (3-8c)"
+"Maximum Per-core Ratio Limits (Fused):","53, 53, 53, 53, 54, 54, 53, 53, 42, 42, 42, 42, 42, 42, 42, 42, 42, 42, 42, 42"
+"Maximum Per-core Ratio Limits (Current):","53, 53, 53, 53, 54, 54, 53, 53, 42, 42, 42, 42, 42, 42, 42, 42, 42, 42, 42, 42"
+"CPU Current:","5287.1 MHz = 53 x 99.8 MHz @ 1.2877 V"
+"LLC/Ring Maximum:","4800.0 MHz = 48.00 x 100.0 MHz"
+"LLC/Ring Current:","4489.0 MHz = 45.00 x 99.8 MHz @ 1.1862 V"
+"CPU Bus Type:","Intel Direct Media Interface (DMI) v4.0"
+"Maximum DMI Link Speed:","16.0 GT/s"
+"Current DMI Link Speed:","16.0 GT/s"
+"Voltage Offset:","Not Supported"
+"Voltage Override:","Not Supported"
+"Ratio Overclocking:","Not Supported"
+"Fused Ratio Limit:","54x"
+"OC Ratio Limit:","N/A"
+"Voltage Mode:","Interpolative"
+"Voltage Offset (Global):","0 mV"
+"IccMax:","140.00 A"
+"Voltage Offset:","Not Supported"
+"Voltage Override:","Not Supported"
+"Ratio Overclocking:","Not Supported"
+"Fused Ratio Limit:","32x"
+"OC Ratio Limit:","N/A"
+"Voltage Mode:","Interpolative"
+"Voltage Offset (Global):","0 mV"
+"IccMax:","30.00 A"
+"Voltage Offset:","Not Supported"
+"Voltage Override:","Not Supported"
+"Ratio Overclocking:","Not Supported"
+"Fused Ratio Limit:","48x"
+"OC Ratio Limit:","N/A"
+"Voltage Mode:","Interpolative"
+"Voltage Offset (Global):","0 mV"
+"Voltage Offset:","Not Supported"
+"Voltage Override:","Not Supported"
+"Ratio Overclocking:","Not Supported"
+"Fused Ratio Limit:","24x"
+"OC Ratio Limit:","N/A"
+"Voltage Mode:","Interpolative"
+"Voltage Offset (Global):","0 mV"
+"Voltage Offset:","Not Supported"
+"Voltage Override:","Not Supported"
+"Ratio Overclocking:","Not Supported"
+"Fused Ratio Limit:","N/A"
+"OC Ratio Limit:","N/A"
+"Voltage Mode:","Interpolative"
+"Voltage Offset (Global):","0 mV"
+"Voltage Offset:","Not Supported"
+"Voltage Override:","Not Supported"
+"Ratio Overclocking:","Not Supported"
+"Fused Ratio Limit:","N/A"
+"OC Ratio Limit:","N/A"
+"Voltage Mode:","Interpolative"
+"Voltage Offset (Global):","0 mV"
+"IA Domain Loadline (AC/DC):","1.700 / 1.700 mOhm"
+"GT Domain Loadline (AC/DC):","4.000 / 4.000 mOhm"
+"L1 Cache (P-cores):","Instruction: 8 x 32 KBytes, Data: 8 x 48 KBytes"
+"L1 Cache (E-cores):","Instruction: 12 x 64 KBytes, Data: 12 x 32 KBytes"
+"L2 Cache (P-cores):","Integrated: 8 x 2 MBytes"
+"L2 Cache (E-cores):","Integrated: 3 x 4 MBytes"
+"L3 Cache:","33 MBytes"
+"FPU on Chip","Present"
+"Enhanced Virtual-86 Mode","Present"
+"I/O Breakpoints","Present"
+"Page Size Extensions","Present"
+"Time Stamp Counter","Present"
+"Pentium-style Model Specific Registers","Present"
+"Physical Address Extension","Present"
+"Machine Check Exception","Present"
+"CMPXCHG8B Instruction","Present"
+"APIC On Chip / PGE (AMD)","Present"
+"Fast System Call","Present"
+"Memory Type Range Registers","Present"
+"Page Global Feature","Present"
+"Machine Check Architecture","Present"
+"CMOV Instruction","Present"
+"Page Attribute Table","Present"
+"36-bit Page Size Extensions","Present"
+"Processor Number","Not Present"
+"CLFLUSH Instruction","Present"
+"Debug Trace and EMON Store","Not Present"
+"Internal ACPI Support","Present"
+"MMX Technology","Present"
+"Fast FP Save/Restore (IA MMX-2)","Present"
+"Streaming SIMD Extensions","Present"
+"Streaming SIMD Extensions 2","Present"
+"Self-Snoop","Present"
+"Multi-Threading Capable","Present"
+"Automatic Clock Control","Present"
+"IA-64 Processor","Not Present"
+"Signal Break on FERR","Present"
+"Virtual Machine Extensions (VMX)","Not Present"
+"Safer Mode Extensions (Intel TXT)","Not Present"
+"Streaming SIMD Extensions 3","Present"
+"Supplemental Streaming SIMD Extensions 3","Present"
+"Streaming SIMD Extensions 4.1","Present"
+"Streaming SIMD Extensions 4.2","Present"
+"AVX Support","Present"
+"Fused Multiply Add (FMA)","Present"
+"Carryless Multiplication (PCLMULQDQ)/GFMUL","Present"
+"CMPXCHG16B Support","Present"
+"MOVBE Instruction","Present"
+"POPCNT Instruction","Present"
+"XSAVE/XRSTOR/XSETBV/XGETBV Instructions","Present"
+"XGETBV/XSETBV OS Enabled","Present"
+"Float16 Instructions","Present"
+"AES Cryptography Support","Present"
+"Random Number Read Instruction (RDRAND)","Present"
+"Extended xAPIC","Present"
+"MONITOR/MWAIT Support","Present"
+"Thermal Monitor 2","Present"
+"Enhanced SpeedStep Technology","Present"
+"L1 Context ID","Not Present"
+"Send Task Priority Messages Disabling","Present"
+"Processor Context ID","Present"
+"Direct Cache Access","Not Present"
+"TSC-deadline Timer","Present"
+"Performance/Debug Capability MSR","Present"
+"IA32 Debug Interface Support","Not Present"
+"64-Bit Debug Store","Not Present"
+"CPL Qualified Debug Store","Not Present"
+"64-bit Extensions","Present"
+"RDTSCP and TSC_AUX Support","Present"
+"1 GB large page support","Present"
+"No Execute","Present"
+"SYSCALL/SYSRET Support","Present"
+"Bit Manipulation Instructions Set 1","Present"
+"Bit Manipulation Instructions Set 2","Present"
+"Advanced Vector Extensions 2 (AVX2)","Present"
+"Advanced Vector Extensions 512 (AVX-512) Foundation","Not Present"
+"AVX-512 Prefetch Instructions","Not Present"
+"AVX-512 Exponential and Reciprocal Instructions","Not Present"
+"AVX-512 Conflict Detection Instructions","Not Present"
+"AVX-512 Doubleword and Quadword Instructions","Not Present"
+"AVX-512 Byte and Word Instructions","Not Present"
+"AVX-512 Vector Length Extensions","Not Present"
+"AVX-512 52-bit Integer FMA Instructions","Not Present"
+"Secure Hash Algorithm (SHA) Extensions","Present"
+"Software Guard Extensions (SGX) Support","Not Present"
+"Supervisor Mode Execution Protection (SMEP)","Present"
+"Supervisor Mode Access Prevention (SMAP)","Present"
+"Hardware Lock Elision (HLE)","Not Present"
+"Restricted Transactional Memory (RTM)","Not Present"
+"Memory Protection Extensions (MPX)","Not Present"
+"Read/Write FS/GS Base Instructions","Present"
+"Enhanced Performance String Instruction","Present"
+"INVPCID Instruction","Present"
+"RDSEED Instruction","Present"
+"Multi-precision Add Carry Instructions (ADX)","Present"
+"PCOMMIT Instructions","Not Present"
+"CLFLUSHOPT Instructions","Present"
+"CLWB Instructions","Present"
+"Time-Stamp Counter Adjustment","Not Present"
+"Platform Quality of Service Monitoring (PQM)","Not Present"
+"Platform Quality of Service Enforcement (PQE)","Not Present"
+"FPU Data Pointer updated only on x87 Exceptions","Not Present"
+"Deprecated FPU CS and FPU DS","Present"
+"Intel Processor Trace","Present"
+"PREFETCHWT1 Instruction","Not Present"
+"AVX-512 Vector Bit Manipulation Instructions","Not Present"
+"AVX-512 Vector Bit Manipulation Instructions 2","Not Present"
+"AVX-512 Galois Fields New Instructions","Present"
+"AVX-512 Vector AES","Present"
+"AVX-512 Vector Neural Network Instructions","Not Present"
+"AVX-512 Bit Algorithms","Not Present"
+"AVX-512 Carry-Less Multiplication Quadword (VPCLMULQDQ)","Present"
+"AVX-512 Vector POPCNT (VPOPCNTD/VPOPCNTQ)","Not Present"
+"User-Mode Instruction Prevention","Present"
+"Protection Keys for User-mode Pages","Not Present"
+"OS Enabled Protection Keys","Not Present"
+"Wait and Pause Enhancements (WAITPKG)","Present"
+"Total Memory Encryption","Present"
+"Key Locker","Not Present"
+"57-bit Linear Addresses, 5-level Paging","Not Present"
+"Read Processor ID","Present"
+"OS Bus-Lock Detection","Not Present"
+"Cache Line Demote","Not Present"
+"MOVDIRI: Direct Stores","Present"
+"MOVDIR64B: Direct Stores","Present"
+"ENQCMD: Enqueue Stores","Not Present"
+"SGX Launch Configuration","Not Present"
+"Protection Keys for Supervisor-Mode Pages","Not Present"
+"Control-Flow Enforcement Technology (CET) Shadow Stack","Present"
+"Attestation Services for Intel SGX","Not Present"
+"AVX-512 4 x Vector Neural Network Instructions Word Variable Precision","Not Present"
+"AVX-512 4 x Fused Multiply Accumulation Packed Single Precision","Not Present"
+"Fast Short REP MOV","Present"
+"User Interrupts","Not Present"
+"AVX-512 VP2INTERSECT Support","Not Present"
+"AVX-512 FP16","Not Present"
+"MD_CLEAR Support","Present"
+"IA32_MCU_OPT_CTRL MSR Support","Not Present"
+"Restricted Transactional Memory (RTM) Always Abort","Not Present"
+"Restricted Transactional Memory (RTM) Force Abort","Not Present"
+"SERIALIZE","Present"
+"Hybrid Processor","Present"
+"TSX Suspend Load Address Tracking","Not Present"
+"Platform Configuration (PCONFIG)","Not Present"
+"Architectural LBRs","Present"
+"Indirect Branch Restricted Speculation (IBRS), Indirect Branch Predictor Barrier (IBPB)","Present"
+"Single Thread Indirect Branch Predictors (STIBP)","Present"
+"L1D_FLUSH Support","Present"
+"IA32_ARCH_CAPABILITIES MSR","Present"
+"IA32_CORE_CAPABILITIES MSR","Not Present"
+"Speculative Store Bypass Disable (SSBD)","Present"
+"Control-Flow Enforcement Technology (CET) Indirect Branch Tracking","Present"
+"Advanced Matrix Extensions (AMX) Tile Architecture","Not Present"
+"Advanced Matrix Extensions (AMX) bfloat16 Support","Not Present"
+"Advanced Matrix Extensions (AMX) 8-bit Integer Operations","Not Present"
+"SHA512 Instructions","Not Present"
+"SM3 Instructions","Not Present"
+"SM4 Instructions","Not Present"
+"Advanced Matrix Extensions (AMX) FP16 Instructions","Not Present"
+"AVX (VEX-encoded) Vector Neural Network Instructions","Present"
+"AVX-512 BFLOAT16 Instructions","Not Present"
+"Fast Zero-Length MOVSB","Not Present"
+"Fast Short STOSB","Present"
+"Fast Short CMPSB, SCASB","Not Present"
+"History Reset","Present"
+"Linear Address Masking","Not Present"
+"Linear Address Space Separation","Not Present"
+"RAO-INT Instructions","Not Present"
+"CMPccXADD Instructions","Not Present"
+"Flexible Return and Event Delivery (FRED)","Not Present"
+"LKGS Instruction","Not Present"
+"WRMSRNS Instruction","Not Present"
+"NMI-source Reporting","Not Present"
+"AVX-IFMA Instructions","Not Present"
+"RD/WR MSRLIST Instructions","Not Present"
+"INVD Execution Prevention After BIOS-Done","Not Present"
+"Move Read-Shared Value (MOVRS)","Not Present"
+"Protected Processor Inventory Number (IA32_PPIN) Support","Not Present"
+"PBNDKB Instruction","Not Present"
+"X86S (Legacy-reduced OS ISA)","Not Present"
+"64-bit SIPI","Not Present"
+"RDMSR/WRMSR Immediate Forms","Not Present"
+"AVX-VNNI-INT8 Instructions","Not Present"
+"AVX-VNNI-INT16 Instructions","Not Present"
+"AVX-NE-CONVERT Instructions","Not Present"
+"PREFETCHIT0/1 Instructions","Not Present"
+"URDMSR/UWRMSR Instructions","Not Present"
+"AMX-COMPLEX Instructions","Not Present"
+"CET Supervisor Shadow-Stack","Not Present"
+"UIRET Support","Not Present"
+"User-Timer Events","Not Present"
+"MWAIT Instruction","Not Present"
+"Static Lockstep Mode","Not Present"
+"Advanced Vector Extensions 10 (AVX10)","Not Present"
+"Advanced Performance Extensions (APX) Foundation","Not Present"
+"Not Exhibiting MXCSR Configuration Dependent Timing (MCDT)","Not Present"
+"UC-Lock Disable Feature","Not Present"
+"Rogue Data Cache Load (RDCL):","Not Susceptible"
+"Speculative Store Bypass (SSB):","Susceptible"
+"Microarchitectural Data Sampling (MDS):","Not Susceptible"
+"MCE on modifying code page size without TLB invalidation:","Not Susceptible"
+"Transactional Asynchronous Abort (TAA):","Not Affected"
+"Shared Buffers Data Read (SBDR), Sideband Stale Data Propagator (SSDP) Vulnerability:","Not Affected"
+"Fill Buffer Stale Data Propagator (FBSDP) Vulnerability:","Not Affected"
+"Primary Stale Data Propagator (PSDP) Vulnerability:","Not Affected"
+"Post-barrier Return Stack Buffer Predictions Vulnerability:","Affected"
+"Gather Data Sampling Vulnerability:","Not Affected"
+"Register File Data Sampling Vulnerability:","Affected"
+"Indirect Target Selection:","Not Affected"
+"Indirect Branch Restriction Speculation (IBRS):","Supported"
+"RTM_DISABLE and TSX_CPUID_CLEAR:","Not Supported"
+"RSB Alternate:","Supported"
+"L1D Flush on VM Entry Not Needed:","Supported"
+"Data Operand Independent Timing Mode (DOITM):","Not Supported"
+"Energy Filtering Control:","Not Supported"
+"Data Operand Independent Timing Mode:","Not Supported"
+"RRSBA Alternate Prediction Behavior:","Not Supported"
+"BHI_NO Branch Prediction Behavior:","Not Supported"
+"MCU Enumeration MSR:","Not Supported"
+"MCU Extended Servicing:","Not Supported"
+"Overclocking Utilized:","Disabled"
+"Dynamic Overclocking Undervolt Protection:","Enabled"
+"Overclocking Secure Status:","Enabled"
+"Overclocking Opt-In:","Not Supported"
+"Thermal Monitor 1:","Supported, Enabled"
+"Thermal Monitor 2:","Supported, Enabled"
+"Enhanced Intel SpeedStep (GV3):","Supported, Enabled"
+"Bi-directional PROCHOT#:","Enabled"
+"Extended Auto-HALT State C1E:","Enabled"
+"MLC Streamer Prefetcher","Supported, Enabled"
+"MLC Spatial Prefetcher","Supported, Enabled"
+"DCU Streamer Prefetcher","Supported, Enabled"
+"DCU IP Prefetcher","Supported, Enabled"
+"Intel Dynamic Acceleration (IDA) Technology:","Not Supported"
+"Intel Dynamic FSB Switching:","Not Supported"
+"Intel Turbo Boost Technology:","Supported, Enabled"
+"Programmable Ratio Limits:","Supported, Disabled"
+"Programmable TDC/TDP Limits:","Supported, Disabled"
+"Hardware Duty Cycling:","Not Supported"
+"Intel Speed Select:","Not Supported"
+"NVME:","Supported"
+"DMI x4 Width:","Supported"
+"DRAM ECC:","Not Supported"
+"VT-d:","Supported"
+"DMI in Gen2 Mode:","Supported"
+"1N Mode DDR Timings:","Supported"
+"Camarillo (DTT) Device:","Supported"
+"2 DIMMs per Channel:","Supported"
+"X2APIC:","Supported"
+"Dual Memory Channel:","Supported"
+"Integrated GPU (IGD):","Enabled"
+"2 Level Memory (2LM):","Not Supported"
+"DDR Overclocking:","Enabled"
+"Maximum Memory Size per Channel:","32 GB (unlimited)"
+"IMGU/IPU Device:","Not Supported"
+"Intel Processor Trace (Northpeak):","Supported"
+"Overclocking:","Disabled"
+"Hyper-Threading (SMT):","Supported"
+"SVM:","Supported"
+"Additive Graphics:","Disabled"
+"PCIe Gen 3:","Supported"
+"DMI Gen 3:","Supported"
+"HDCP:","Supported"
+"L Technology:","1LM"
+"VMD:","Supported"
+"PCIe Gen 5:","Supported"
+"PCIe Gen 4:","Supported"
+"BCLK OC Limit:","100 MHz"
+"DDR4:","Supported"
+"LPDDR4:","Not Supported"
+"Dynamic Memory Frequency (QCLK GV):","Supported"
+"Software Guard Extension (SGX):","Not Supported"
+"DDR5:","Supported"
+"Maximum Supported DDR5 Frequency:","Unlimited"
+"LPDDR5:","Not Supported"
+"VCC VR:","Richtek (0x1), IMVP9.1/Psys"
+"VR Thermal Sensor:","Not Supported"
+"Maximum Physical Address Size:","46-bit (64 TBytes)"
+"Maximum Virtual Address Size:","48-bit (256 TBytes)"
+"Range 0-800000000 (0MB-32768MB) Type:","Write Back (WB)"
+"Range 7C000000-80000000 (1984MB-2048MB) Type:","Uncacheable (UC)"
+"Range 80000000-100000000 (2048MB-4096MB) Type:","Uncacheable (UC)"
+
+Motherboard
+
+"Computer Brand Name:","HP HP Pro Tower 280 G9 E PCI Desktop PC"
+"Motherboard Model:","HP 8B26"
+"Motherboard Chipset:","Intel H770 (Raptor Lake-S PCH)"
+"Motherboard Slots:","1xPCI, 2xPCI Express x1, 2xPCI Express x4, 1xPCI Express x16"
+"PCI Express Version Supported:","v4.0"
+"USB Version Supported:","v3.2"
+"BIOS Manufacturer:","AMI"
+"BIOS Date:","11/27/2025"
+"BIOS Version:","F.21"
+"UEFI BIOS:","Capable"
+"Super-IO/LPC Chip:","ITE IT8631E"
+"Trusted Platform Module (TPM) Chip:","Present, version 2.0"
+
+ACPI Devices
+
+
+Motherboard resources
+
+"Device Name:","Motherboard resources"
+"I/O Port:","1854 - 1857"
+"I/O Port:","1854 - 1857"
+
+Trusted Platform Module 2.0
+
+"Device Name:","Trusted Platform Module 2.0"
+"Memory Location:","FED40000 - FED44FFF"
+"Memory Location:","FED40000 - FED44FFF"
+"IRQ:","109"
+
+Programmable interrupt controller
+
+"Device Name:","Programmable interrupt controller"
+"I/O Port:","0020 - 0021"
+"I/O Port:","0030 - 0031"
+"I/O Port:","00A0 - 00A1"
+"I/O Port:","00B0 - 00B1"
+"IRQ:","1114369"
+"IRQ:","1114369"
+"IRQ:","1114369"
+"IRQ:","1114369"
+"I/O Port:","0020 - 0021"
+"I/O Port:","0024 - 0025"
+"I/O Port:","0028 - 0029"
+"I/O Port:","002C - 002D"
+"I/O Port:","0030 - 0031"
+"I/O Port:","0034 - 0035"
+"I/O Port:","0038 - 0039"
+"I/O Port:","003C - 003D"
+"I/O Port:","00A0 - 00A1"
+"I/O Port:","00A4 - 00A5"
+"I/O Port:","00A8 - 00A9"
+"I/O Port:","00AC - 00AD"
+"I/O Port:","00B0 - 00B1"
+"I/O Port:","00B4 - 00B5"
+"I/O Port:","00B8 - 00B9"
+"I/O Port:","00BC - 00BD"
+"I/O Port:","04D0 - 04D1"
+
+System timer
+
+"Device Name:","System timer"
+"I/O Port:","0040 - 0043"
+"DMA:","0"
+"I/O Port:","0040 - 0043"
+"I/O Port:","0050 - 0053"
+"IRQ:","0"
+
+High precision event timer
+
+"Device Name:","High precision event timer"
+"Memory Location:","FED00000 - FED003FF"
+"Memory Location:","FED00000 - FED003FF"
+
+Communications Port
+
+"Device Name:","Communications Port"
+"I/O Port:","03F8 - 03FF"
+"I/O Port:","02E8 - 02EF"
+"IRQ:","3"
+"I/O Port:","02E8 - 02EF"
+"IRQ:","4"
+"I/O Port:","02F8 - 02FF"
+"IRQ:","3"
+"I/O Port:","02F8 - 02FF"
+"IRQ:","4"
+"I/O Port:","03E8 - 03EF"
+"IRQ:","4"
+"I/O Port:","03F8 - 03FF"
+"IRQ:","4"
+
+PCI Express Root Complex
+
+"Device Name:","PCI Express Root Complex"
+"I/O Port:","0000 - FFFFFFFF"
+"Memory Location:","000A0000 - 000BFFFF"
+"Memory Location:","000E4000 - 000E3FFF"
+"Memory Location:","000EC000 - 000EFFFF"
+"I/O Port:","0000 - 0CF7"
+"I/O Port:","0D00 - FFFF"
+"Memory Location:","000A0000 - 000BFFFF"
+"Memory Location:","000E0000 - 000E3FFF"
+"Memory Location:","000E4000 - 000E7FFF"
+"Memory Location:","000E8000 - 000EBFFF"
+"Memory Location:","000EC000 - 000EFFFF"
+"Memory Location:","80400000 - BFFFFFFF"
+
+Motherboard resources
+
+"Device Name:","Motherboard resources"
+"I/O Port:","0A00 - 0A0F"
+"I/O Port:","0A40 - 0A4F"
+"I/O Port:","0A80 - 0A8F"
+"I/O Port:","0A00 - 0A0F"
+"I/O Port:","0A10 - 0A1F"
+"I/O Port:","0A20 - 0A2F"
+"I/O Port:","0A30 - 0A3F"
+"I/O Port:","0A40 - 0A4F"
+"I/O Port:","0A50 - 0A5F"
+"I/O Port:","0A60 - 0A6F"
+"I/O Port:","0A70 - 0A7F"
+"I/O Port:","0A80 - 0A8F"
+"I/O Port:","0A90 - 0B8E"
+"I/O Port:","0AA0 - 0AAF"
+"I/O Port:","0AB0 - 0ABF"
+"I/O Port:","0AC0 - 0ACF"
+"I/O Port:","0AD0 - 0ADF"
+
+Motherboard resources
+
+"Device Name:","Motherboard resources"
+"Memory Location:","FEDC0000 - FEDC7FFF"
+"Memory Location:","FED20000 - FED7FFFF"
+"Memory Location:","FEDC0000 - FEDC7FFF"
+"Memory Location:","FEDA0000 - FEDA0FFF"
+"Memory Location:","FEDA1000 - FEDA1FFF"
+"Memory Location:","C0000000 - CFFFFFFF"
+"Memory Location:","FED20000 - FED7FFFF"
+"Memory Location:","FED90000 - FED93FFF"
+"Memory Location:","FED45000 - FED8FFFF"
+"Memory Location:","FEE00000 - FEEFFFFF"
+
+Motherboard resources
+
+"Device Name:","Motherboard resources"
+"I/O Port:","002E - 002F"
+"I/O Port:","0065"
+"I/O Port:","0000 - 006F"
+"I/O Port:","0092"
+"IRQ:","1114369"
+"I/O Port:","002E - 002F"
+"I/O Port:","004E - 004F"
+"I/O Port:","0061"
+"I/O Port:","0063"
+"I/O Port:","0065"
+"I/O Port:","0067"
+"I/O Port:","0070"
+"I/O Port:","0080"
+"I/O Port:","0092"
+"I/O Port:","00B2 - 00B3"
+"I/O Port:","0680 - 069F"
+"I/O Port:","164E - 164F"
+
+Motherboard resources
+
+"Device Name:","Motherboard resources"
+"I/O Port:","2000 - 20FE"
+"I/O Port:","2000 - 20FE"
+
+Microsoft ACPI-Compliant Embedded Controller
+
+"Device Name:","Microsoft ACPI-Compliant Embedded Controller"
+"I/O Port:","0062"
+"I/O Port:","0062"
+"I/O Port:","0066"
+
+SMBIOS DMI
+
+
+BIOS
+
+"BIOS Vendor:","AMI"
+"BIOS Version:","F.21"
+"BIOS Release Date:","11/27/2025"
+"BIOS Start Segment:","F000"
+"BIOS Size:","16 MBytes"
+"System BIOS Version:","15.33"
+"Embedded Controller Firmware Version:","20.9"
+"ISA Support:","Not Present"
+"MCA Support:","Not Present"
+"EISA Support:","Not Present"
+"PCI Support:","Present"
+"PC Card (PCMCIA) Support:","Not Present"
+"Plug-and-Play Support:","Present"
+"APM Support:","Not Present"
+"Flash BIOS:","Present"
+"BIOS Shadow:","Present"
+"VL-VESA Support:","Not Present"
+"ESCD Support:","Not Present"
+"Boot from CD:","Present"
+"Selectable Boot:","Present"
+"BIOS ROM Socketed:","Not Present"
+"Boot from PC Card:","Not Present"
+"EDD Support:","Present"
+"NEC PC-98 Support:","Not Present"
+"ACPI Support:","Present"
+"USB Legacy Support:","Not Present"
+"AGP Support:","Not Present"
+"I2O Boot Support:","Not Present"
+"LS-120 Boot Support:","Not Present"
+"ATAPI ZIP Drive Boot Support:","Not Present"
+"IEE1394 Boot Support:","Not Present"
+"Smart Battery Support:","Not Present"
+"BIOS Boot Specification Support:","Present"
+"Function key-initiated Network Service Boot Support:","Present"
+"Targeted Content Distribution Support:","Present"
+"UEFI Specification Support:","Present"
+"Virtual Machine:","Not Present"
+
+System
+
+"System Manufacturer:","HP"
+"Product Name:","HP Pro Tower 280 G9 E PCI Desktop PC"
+"Product Version:",""
+"Product Serial Number:","4CE510CCZG"
+"UUID:","{BE2E7781-C2D1-A943-3512-106E5E5E235C}"
+"SKU Number:","B9LE8PT#AKL"
+"Family:","103C_53307F HP 200 Series"
+
+Mainboard
+
+"Mainboard Manufacturer:","HP"
+"Mainboard Name:","8B26"
+"Mainboard Version:","A (SMVB)"
+"Mainboard Serial Number:","PRCWR0FCYKO23E"
+"Asset Tag:"," "
+"Location in chassis:"," "
+
+System Enclosure
+
+"Manufacturer:","HP"
+"Case Type:","Desktop"
+"Version:"," "
+"Serial Number:","4CE510CCZG"
+"Asset Tag Number:"," "
+
+OEM Strings
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+System Configuration Options
+
+
+
+System Boot Information
+
+"Boot Status:","No error occurred"
+
+Management Device
+
+"Device Description:","LM78-1"
+"Device Type:","National Semiconductor LM78"
+"Device Address:","I/O: 0"
+
+Voltage Probe
+
+"Description:","LM78A"
+"Location:","Motherboard"
+"Status:","OK"
+"Maximum Value:","Unknown"
+"Minimum Value:","Unknown"
+"Resolution:","Unknown"
+"Tolerance:","Unknown"
+"Accuracy:","Unknown"
+
+Management Device Threshold Data
+
+
+Management Device Component
+
+
+Temperature Probe
+
+"Description:","LM78A"
+"Location:","Motherboard"
+"Status:","OK"
+"Maximum Value:","Unknown"
+"Minimum Value:","OK"
+"Nominal Value:","OK"
+"Resolution:","OK"
+"Tolerance:","OK"
+"Accuracy:","Unknown"
+
+Management Device Threshold Data
+
+
+Management Device Component
+
+
+Cooling Device
+
+"Type:","Power Supply Fan"
+"Description:","Cooling Dev 1"
+"Status:","OK"
+
+Management Device Threshold Data
+
+
+Management Device Component
+
+
+Cooling Device
+
+"Type:","Power Supply Fan"
+"Description:",""
+"Status:","OK"
+
+Management Device Threshold Data
+
+
+Management Device Component
+
+
+Electrical Current Probe
+
+"Description:","ABC"
+"Location:","Motherboard"
+"Status:","OK"
+"Maximum Value:","Unknown"
+"Minimum Value:","Unknown"
+"Resolution:","Unknown"
+"Tolerance:","Unknown"
+"Accuracy:","Unknown"
+
+Management Device Threshold Data
+
+
+Management Device Component
+
+
+Voltage Probe
+
+"Description:","LM78A"
+"Location:","Power Unit"
+"Status:","OK"
+"Maximum Value:","Unknown"
+"Minimum Value:","Unknown"
+"Resolution:","Unknown"
+"Tolerance:","Unknown"
+"Accuracy:","Unknown"
+
+Temperature Probe
+
+"Description:","LM78A"
+"Location:","Power Unit"
+"Status:","OK"
+"Maximum Value:","Unknown"
+"Minimum Value:","OK"
+"Nominal Value:","OK"
+"Resolution:","OK"
+"Tolerance:","OK"
+"Accuracy:","Unknown"
+
+Cooling Device
+
+"Type:","Power Supply Fan"
+"Description:","Cooling Dev 1"
+"Status:","OK"
+
+Electrical Current Probe
+
+"Description:","ABC"
+"Location:","Power Unit"
+"Status:","OK"
+"Maximum Value:","Unknown"
+"Minimum Value:","Unknown"
+"Resolution:","Unknown"
+"Tolerance:","Unknown"
+"Accuracy:","Unknown"
+
+System Power Supply
+
+"Location:"," "
+"Device Name:"," "
+"Manufacturer:"," "
+"Serial Number:"," "
+"Asset Tag Number:"," "
+"Model Part Number:","Standard Efficiency"
+"Revision Level:"," "
+"Power Supply Status:","Present"
+"Power Supply Type:","Switching"
+"Power Status:","OK"
+"Hot replaceable:","No"
+"Unplugged from wall:","No"
+
+Processor Additional Information
+
+"Firmware Component Name:"," "
+"Firmware Manufacturer:",""
+"Firmware Version:"," "
+"Firmware Release Date:",""
+
+TPM
+
+"TPM Specification Version:","2.0"
+"TPM Vendor:","Infineon"
+"TPM Description:","INFINEON"
+
+Firmware Inventory Information
+
+"Firmware Component Name:","TPM Firmware"
+"Firmware Manufacturer:","INFINEON"
+"Firmware Version:","F0017.450000"
+"Firmware Release Date:","2021-05-15T00:00:00Z"
+
+Firmware Version Information
+
+"FSP Binary Version","4.0.0.0"
+
+Firmware Version Information
+
+"Reference Code - CPU","12.0.246.80"
+"uCode Version","0.0.1.47"
+"TXT ACM version","1.18.16.0"
+
+Firmware Version Information
+
+"Reference Code - ME","12.0.246.80"
+"MEBx version","0.0.0.0"
+"ME Firmware Version","16.1.38.2676, Consumer SKU"
+
+Firmware Version Information
+
+"Reference Code - PCH","12.0.246.80"
+"PCH-CRID Status","Disabled"
+"PCH-CRID Original Value","0x11"
+"PCH-CRID New Value","0x11"
+"OPROM - RST - RAID","2.70.0.0"
+"PCH Hsio Version","4.0.0.0"
+
+Firmware Version Information
+
+"Reference Code - SA - System Agent","12.0.246.80"
+"Reference Code - MRC","0.0.4.237"
+"SA - PCIe Version","12.0.246.80"
+"SA-CRID Status","Disabled"
+"SA-CRID Original Value","0.0.0.1"
+"SA-CRID New Value","0.0.0.1"
+"OPROM - VBIOS",""
+"IO Manageability Engine FW Version",""
+"PHY Build Version",""
+"Thunderbolt(TM) FW Version",""
+"System Agent Manageability Engine FW Version",""
+
+L1 Cache
+
+"Socket Designation:","L1 Cache"
+"Cache State:","Enabled"
+"Cache Location:","Internal"
+"Cache Type:","L1 Data"
+"Cache Scheme:","Write-Back"
+"Supported SRAM Type:","Synchronous"
+"Current SRAM Type:","Synchronous"
+"Cache Speed:","Unknown"
+"Error Correction Type:","Parity"
+"Maximum Cache Size:","384 KBytes"
+"Installed Cache Size:","384 KBytes"
+"Cache Associativity:","12-way Set-Associative"
+
+L1 Cache
+
+"Socket Designation:","L1 Cache"
+"Cache State:","Enabled"
+"Cache Location:","Internal"
+"Cache Type:","L1 Instruction"
+"Cache Scheme:","Write-Back"
+"Supported SRAM Type:","Synchronous"
+"Current SRAM Type:","Synchronous"
+"Cache Speed:","Unknown"
+"Error Correction Type:","Parity"
+"Maximum Cache Size:","256 KBytes"
+"Installed Cache Size:","256 KBytes"
+"Cache Associativity:","8-way Set-Associative"
+
+L2 Cache
+
+"Socket Designation:","L2 Cache"
+"Cache State:","Enabled"
+"Cache Location:","Internal"
+"Cache Type:","L2 Unified"
+"Cache Scheme:","Write-Back"
+"Supported SRAM Type:","Synchronous"
+"Current SRAM Type:","Synchronous"
+"Cache Speed:","Unknown"
+"Error Correction Type:","Single-bit ECC"
+"Maximum Cache Size:","16384 KBytes"
+"Installed Cache Size:","16384 KBytes"
+"Cache Associativity:","16-way Set-Associative"
+
+L3 Cache
+
+"Socket Designation:","L3 Cache"
+"Cache State:","Enabled"
+"Cache Location:","Internal"
+"Cache Type:","L3 Unified"
+"Cache Scheme:","Write-Back"
+"Supported SRAM Type:","Synchronous"
+"Current SRAM Type:","Synchronous"
+"Cache Speed:","Unknown"
+"Error Correction Type:","Multi-bit ECC"
+"Maximum Cache Size:","33792 KBytes"
+"Installed Cache Size:","33792 KBytes"
+"Cache Associativity:","Unknown"
+
+L1 Cache
+
+"Socket Designation:","L1 Cache"
+"Cache State:","Enabled"
+"Cache Location:","Internal"
+"Cache Type:","L1 Data"
+"Cache Scheme:","Write-Back"
+"Supported SRAM Type:","Synchronous"
+"Current SRAM Type:","Synchronous"
+"Cache Speed:","Unknown"
+"Error Correction Type:","Parity"
+"Maximum Cache Size:","384 KBytes"
+"Installed Cache Size:","384 KBytes"
+"Cache Associativity:","8-way Set-Associative"
+
+L1 Cache
+
+"Socket Designation:","L1 Cache"
+"Cache State:","Enabled"
+"Cache Location:","Internal"
+"Cache Type:","L1 Instruction"
+"Cache Scheme:","Write-Back"
+"Supported SRAM Type:","Synchronous"
+"Current SRAM Type:","Synchronous"
+"Cache Speed:","Unknown"
+"Error Correction Type:","Parity"
+"Maximum Cache Size:","768 KBytes"
+"Installed Cache Size:","768 KBytes"
+"Cache Associativity:","8-way Set-Associative"
+
+L2 Cache
+
+"Socket Designation:","L2 Cache"
+"Cache State:","Enabled"
+"Cache Location:","Internal"
+"Cache Type:","L2 Unified"
+"Cache Scheme:","Write-Back"
+"Supported SRAM Type:","Synchronous"
+"Current SRAM Type:","Synchronous"
+"Cache Speed:","Unknown"
+"Error Correction Type:","Single-bit ECC"
+"Maximum Cache Size:","12288 KBytes"
+"Installed Cache Size:","12288 KBytes"
+"Cache Associativity:","16-way Set-Associative"
+
+L3 Cache
+
+"Socket Designation:","L3 Cache"
+"Cache State:","Enabled"
+"Cache Location:","Internal"
+"Cache Type:","L3 Unified"
+"Cache Scheme:","Write-Back"
+"Supported SRAM Type:","Synchronous"
+"Current SRAM Type:","Synchronous"
+"Cache Speed:","Unknown"
+"Error Correction Type:","Multi-bit ECC"
+"Maximum Cache Size:","33792 KBytes"
+"Installed Cache Size:","33792 KBytes"
+"Cache Associativity:","Unknown"
+
+Processor
+
+"Processor Manufacturer:","Intel(R) Corporation"
+"Processor Version:","Intel(R) Core(TM) i7-14700"
+"External Clock:","100 MHz"
+"Maximum Clock Supported:","5400 MHz"
+"Current Clock:","4257 MHz"
+"CPU Socket:","Populated"
+"CPU Status:","Enabled"
+"Processor Type:","Central Processor"
+"Processor Voltage:","1.1 V"
+"Processor Upgrade:","Socket LGA1700"
+"Socket Designation:","U3E1"
+
+Intel vPro
+
+"Intel ME Version:","v16.1, Build 2676, Hotfix 38"
+"CPU VMX Support:","Supported"
+"CPU VMX Status:","Enabled"
+"CPU TXT Support:","Supported"
+"CPU TXT Status:","Disabled"
+"Intel ME Status:","Enabled"
+"Intel AMT Support:","Not Supported"
+"Intel Standard Manageability:","Not Supported"
+"KVM Support:","Not Supported"
+"KVM Status:","Disabled"
+"Local Wakeup Timer Support:","Not Supported"
+"BIOS VT-d Support:","Supported"
+"BIOS TXT Support:","Supported"
+"BIOS VT-x Support:","Supported"
+"Intel Trusted Device Setup Measured Boot Support:","Not Supported"
+"Intel Trusted Device Setup Boot and Setup Lock Support:","Not Supported"
+"Intel Trusted Device Setup Chassis Intrusion Detection Support:","Not Supported"
+
+On Board Device
+
+"Device Description:","Onboard - Other"
+"Device Type:","Unknown"
+"Device Status:","Enabled"
+"Base Segment:Bus:Device:Function Number:","0:0:0:0"
+
+On Board Device
+
+"Device Description:","Onboard - Video"
+"Device Type:","Video Adapter"
+"Device Status:","Enabled"
+"Base Segment:Bus:Device:Function Number:","0:0:2:0"
+
+On Board Device
+
+"Device Description:","Onboard - Other"
+"Device Type:","Unknown"
+"Device Status:","Enabled"
+"Base Segment:Bus:Device:Function Number:","0:0:6:0"
+
+On Board Device
+
+"Device Description:","Onboard - Other"
+"Device Type:","Unknown"
+"Device Status:","Enabled"
+"Base Segment:Bus:Device:Function Number:","0:0:8:0"
+
+On Board Device
+
+"Device Description:","Onboard - Other"
+"Device Type:","Unknown"
+"Device Status:","Enabled"
+"Base Segment:Bus:Device:Function Number:","0:0:10:0"
+
+On Board Device
+
+"Device Description:","Onboard - Other"
+"Device Type:","Unknown"
+"Device Status:","Enabled"
+"Base Segment:Bus:Device:Function Number:","0:0:14:0"
+
+On Board Device
+
+"Device Description:","Onboard - Other"
+"Device Type:","Unknown"
+"Device Status:","Enabled"
+"Base Segment:Bus:Device:Function Number:","0:0:20:0"
+
+On Board Device
+
+"Device Description:","Onboard - Other"
+"Device Type:","Unknown"
+"Device Status:","Enabled"
+"Base Segment:Bus:Device:Function Number:","0:0:20:2"
+
+On Board Device
+
+"Device Description:","Onboard - Other"
+"Device Type:","Unknown"
+"Device Status:","Enabled"
+"Base Segment:Bus:Device:Function Number:","0:0:21:0"
+
+On Board Device
+
+"Device Description:","Onboard - Other"
+"Device Type:","Unknown"
+"Device Status:","Enabled"
+"Base Segment:Bus:Device:Function Number:","0:0:22:0"
+
+On Board Device
+
+"Device Description:","Onboard - Other"
+"Device Type:","Unknown"
+"Device Status:","Enabled"
+"Base Segment:Bus:Device:Function Number:","0:0:23:0"
+
+On Board Device
+
+"Device Description:","Onboard - Other"
+"Device Type:","Unknown"
+"Device Status:","Enabled"
+"Base Segment:Bus:Device:Function Number:","0:0:31:0"
+
+On Board Device
+
+"Device Description:","Onboard - Sound"
+"Device Type:","Audio Device"
+"Device Status:","Enabled"
+"Base Segment:Bus:Device:Function Number:","0:0:31:3"
+
+On Board Device
+
+"Device Description:","Onboard - Other"
+"Device Type:","Unknown"
+"Device Status:","Enabled"
+"Base Segment:Bus:Device:Function Number:","0:0:31:4"
+
+On Board Device
+
+"Device Description:","Onboard - Other"
+"Device Type:","Unknown"
+"Device Status:","Enabled"
+"Base Segment:Bus:Device:Function Number:","0:0:31:5"
+
+Firmware Version Information
+
+"Lan Phy Version",""
+"Sensor Firmware Version",""
+"Debug Mode Status","Disabled"
+"Performance Mode Status","Disabled"
+"Debug Use USB(Disabled:Serial)","Disabled"
+"ICC Overclocking Version",""
+"UNDI Version",""
+"EC FW Version","0.1.0.0"
+"GOP Version","0.23.0.4225"
+"Royal Park Version",""
+"Platform Version","0.7.0.0"
+"RST PreOS Version","20.1.3.5855"
+"TCSS PD0 Version",""
+"TCSS PD1 Version",""
+
+BIOS Language
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Group Associations
+
+
+Group Associations
+
+
+Memory Devices
+
+
+Physical Memory Array
+
+"Array Location:","System board"
+"Array Use:","System memory"
+"Error Detecting Method:","None"
+"Memory Capacity:","128 GBytes"
+"Memory Devices:","4"
+
+Memory Array Mapped Address
+
+"Starting Address:","00000000"
+"Ending Address:","00FFFFFF"
+"Partition Width:","1"
+
+Memory Device Mapped Address
+
+"Starting Address:","00000000"
+"Ending Address:","00FFFFFF"
+"Partition Row Position:","1"
+"Interleave Position:","Non-interleaved"
+"Interleave Data Depth:","0"
+
+Memory Device
+
+"Total Width:","64 bits"
+"Data Width:","64 bits"
+"Device Size:","16384 MBytes"
+"Device Form Factor:","DIMM"
+"Device Locator:","DIMM1"
+"Bank Locator:","BANK 0"
+"Device Type:","DDR5"
+"Device Type Detail:","Synchronous"
+"Memory Speed:","5600 MT/s"
+"Configured Memory Speed:","4400 MT/s"
+"Manufacturer:","Samsung"
+"Serial Number:","056399ED"
+"Part Number:","M323R2GA3PB0-CWMOL  "
+"Asset Tag:","          "
+"Volatile Size:","16 GBytes"
+
+Memory Device
+
+"Total Width:","0 bits"
+"Data Width:","0 bits"
+"Device Size:","0 MBytes"
+"Device Form Factor:","Unknown"
+"Device Locator:","DIMM2"
+"Bank Locator:","BANK 0"
+"Device Type:","Unknown"
+"Device Type Detail:",""
+"Manufacturer:",""
+"Serial Number:",""
+"Part Number:",""
+"Asset Tag:",""
+
+Port Connectors
+
+
+Network Port
+
+"Port Type:","Network Port"
+"Internal Reference:","LJ9"
+"Internal Connector Type:","RJ-45"
+"External Reference:","Network"
+"External Connector Type:","RJ-45"
+
+USB
+
+"Port Type:","USB"
+"Internal Reference:","LJ9"
+"Internal Connector Type:","Access Bus (USB)"
+"External Reference:","Rear USB 2.0 Port 3"
+"External Connector Type:","Access Bus (USB)"
+
+USB
+
+"Port Type:","USB"
+"Internal Reference:","LJ9"
+"Internal Connector Type:","Access Bus (USB)"
+"External Reference:","Rear USB 2.0 Port 8"
+"External Connector Type:","Access Bus (USB)"
+
+USB
+
+"Port Type:","USB"
+"Internal Reference:","J8"
+"Internal Connector Type:","Access Bus (USB)"
+"External Reference:","Front TYPE C"
+"External Connector Type:","Access Bus (USB)"
+
+USB
+
+"Port Type:","USB"
+"Internal Reference:","J74"
+"Internal Connector Type:","Access Bus (USB)"
+"External Reference:","Front USB 3.1 Port 1"
+"External Connector Type:","Access Bus (USB)"
+
+USB
+
+"Port Type:","USB"
+"Internal Reference:","J91"
+"Internal Connector Type:","Access Bus (USB)"
+"External Reference:","Front USB 3.1 Port 7"
+"External Connector Type:","Access Bus (USB)"
+
+USB
+
+"Port Type:","USB"
+"Internal Reference:","J70"
+"Internal Connector Type:","Access Bus (USB)"
+"External Reference:","Front USB 3.1 Port 2"
+"External Connector Type:","Access Bus (USB)"
+
+USB
+
+"Port Type:","USB"
+"Internal Reference:","J71"
+"Internal Connector Type:","Access Bus (USB)"
+"External Reference:","Front USB 3.1 Port 5"
+"External Connector Type:","Access Bus (USB)"
+
+USB
+
+"Port Type:","USB"
+"Internal Reference:","J90"
+"Internal Connector Type:","Access Bus (USB)"
+"External Reference:","Front USB 3.1 Port 9"
+"External Connector Type:","Access Bus (USB)"
+
+Port Connector
+
+"Port Type:","Unknown"
+"Internal Reference:","P5"
+"Internal Connector Type:","Unknown"
+"External Reference:","R_USB_HEADER"
+"External Connector Type:","Unknown"
+
+Video Port
+
+"Port Type:","Video Port"
+"Internal Reference:","HDJ206"
+"Internal Connector Type:","Unknown"
+"External Reference:","HDMI"
+"External Connector Type:","Unknown"
+
+Video Port
+
+"Port Type:","Video Port"
+"Internal Reference:","J64"
+"Internal Connector Type:","Unknown"
+"External Reference:","DP"
+"External Connector Type:","Unknown"
+
+Audio Port
+
+"Port Type:","Audio Port"
+"Internal Reference:","AJ78"
+"Internal Connector Type:","Unknown"
+"External Reference:","Line Out"
+"External Connector Type:","Mini-jack (headphones)"
+
+Audio Port
+
+"Port Type:","Audio Port"
+"Internal Reference:","AJ76"
+"Internal Connector Type:","Unknown"
+"External Reference:","Front Combo Jack"
+"External Connector Type:","Mini-jack (headphones)"
+
+SATA
+
+"Port Type:","SATA"
+"Internal Reference:","SATA0"
+"Internal Connector Type:","SAS/SATA Plug Receptacle"
+"External Reference:","SATA0"
+"External Connector Type:","None"
+
+SATA
+
+"Port Type:","SATA"
+"Internal Reference:","SATA1"
+"Internal Connector Type:","SAS/SATA Plug Receptacle"
+"External Reference:","SATA1"
+"External Connector Type:","None"
+
+Video Port
+
+"Port Type:","Video Port"
+"Internal Reference:","VJ69"
+"Internal Connector Type:","Unknown"
+"External Reference:","VGA"
+"External Connector Type:","Unknown"
+
+Port Connector
+
+"Port Type:","Unknown"
+"Internal Reference:","CN1"
+"Internal Connector Type:","Unknown"
+"External Reference:","COMA"
+"External Connector Type:","Unknown"
+
+Port Connector
+
+"Port Type:","Unknown"
+"Internal Reference:","CP54"
+"Internal Connector Type:","Unknown"
+"External Reference:","COMB_HEADER"
+"External Connector Type:","Unknown"
+
+Port Connector
+
+"Port Type:","Unknown"
+"Internal Reference:","P78"
+"Internal Connector Type:","Unknown"
+"External Reference:","PS/2 HEADER"
+"External Connector Type:","Unknown"
+
+System Slots
+
+
+PCIE_x16
+
+"Slot Designation:","PCIE_x16"
+"Slot Type:","PCI Express"
+"Slot Usage:","Empty"
+"Slot Data Bus Width:","16x / x16"
+"Slot Length:","Long"
+
+M2_WIFI
+
+"Slot Designation:","M2_WIFI"
+"Slot Type:","PCI Express"
+"Slot Usage:","In use"
+"Slot Data Bus Width:","1x / x1"
+"Slot Length:","Short"
+"Base Segment:Bus:Device:Function Number:","0:2:28:3"
+
+M2_2280
+
+"Slot Designation:","M2_2280"
+"Slot Type:","PCI Express"
+"Slot Usage:","Empty"
+"Slot Data Bus Width:","4x / x4"
+"Slot Length:","Short"
+
+PCIE_x1
+
+"Slot Designation:","PCIE_x1"
+"Slot Type:","PCI Express"
+"Slot Usage:","In use"
+"Slot Data Bus Width:","1x / x1"
+"Slot Length:","Short"
+"Base Segment:Bus:Device:Function Number:","0:1:28:5"
+
+M2_2280
+
+"Slot Designation:","M2_2280"
+"Slot Type:","PCI Express"
+"Slot Usage:","Empty"
+"Slot Data Bus Width:","4x / x4"
+"Slot Length:","Short"
+
+PCI
+
+"Slot Designation:","PCI"
+"Slot Type:","PCI"
+"Slot Usage:","Empty"
+"Slot Data Bus Width:","1x / x1"
+"Slot Length:","Short"
+
+Intel ME
+
+"ME Current Working State:","Normal"
+"Manufacturing Mode:","Not Active"
+"ME Current Operation Mode:","Normal"
+"Boot Guard Status:","Enabled"
+"Boot Guard Verified Boot Policy:","Enabled"
+"Boot Guard Measured Boot Policy:","Enabled"
+"Intel ME Version:","16.1, Build 2676, Hot Fix 38"
+"Intel ME Recovery Image Version:","16.1, Build 2676, Hot Fix 38"
+"Intel ME FITC Version:","16.1, Build 2418, Hot Fix 32"
+"Full Network Manageability:","Not Capable"
+"Standard Network Manageability:","Not Capable"
+"Manageability (AMT):","Not Capable"
+"Manageability Upgrade:","Not Capable"
+"Capability Licensing Service:","Not Capable"
+"Intel Sensor Hub (ISH):","Not Capable"
+"Protected Audio Video Path (PAVP):","Capable"
+"IPV6:","Not Capable"
+"KVM Remote Control:","Not Capable"
+"Dynamic Application Loader (DAL):","Capable"
+"Cipher Transport Layer (TLS):","Capable"
+"Wireless LAN (WLAN):","Not Capable"
+"Platform Trust Technology (PTT):","Not Capable"
+"Full Network Manageability:","Disabled"
+"Standard Network Manageability:","Disabled"
+"Manageability (AMT):","Disabled"
+"Manageability Upgrade:","Disabled"
+"Capability Licensing Service:","Disabled"
+"Intel Sensor Hub (ISH):","Disabled"
+"Protected Audio Video Path (PAVP):","Enabled"
+"IPV6:","Disabled"
+"KVM Remote Control:","Disabled"
+"Dynamic Application Loader (DAL):","Enabled"
+"Cipher Transport Layer (TLS):","Enabled"
+"Wireless LAN (WLAN):","Disabled"
+"Platform Trust Technology (PTT):","Disabled"
+"Platform Target Usage Type:","Desktop"
+"SKU:","Regular SKU"
+"ME Firmware Image Type:","Consumer SKU Firmware"
+"Platform Manageability Application:","None"
+"Host ME Region Flash Protection Override (HMRFPO) Status:","Locked"
+
+Memory
+
+"Total Memory Size:","16 GBytes"
+"Total Memory Size [MB]:","16384"
+"Current Memory Clock:","2194.6 MHz"
+"Current Timing (tCAS-tRCD-tRP-tRAS):","36-36-36-70"
+"Memory Channels Supported:","4"
+"Memory Channels Active:","2"
+"Command Rate (CR):","2T"
+"Read to Read Delay (tRDRD_SG/TrdrdScL) Same Bank Group:","12T"
+"Read to Read Delay (tRDRD_DG/TrdrdScDlr) Different Bank Group:","8T"
+"Read to Read Delay (tRDRD_SD) Same DIMM:","14T"
+"Read to Read Delay (tRDRD_DD) Different DIMM:","14T"
+"Write to Write Delay (tWRWR_SG/TwrwrScL) Same Bank Group:","24T"
+"Write to Write Delay (tWRWR_DG/TwrwrScDlr) Different Bank Group:","8T"
+"Write to Write Delay (tWRWR_SD) Same DIMM:","14T"
+"Write to Write Delay (tWRWR_DD) Different DIMM:","14T"
+"Read to Write Delay (tRDWR_SG/TrdwrScL) Same Bank Group:","18T"
+"Read to Write Delay (tRDWR_DG/TrdwrScDlr) Different Bank Group:","18T"
+"Read to Write Delay (tRDWR_SD) Same DIMM:","20T"
+"Read to Write Delay (tRDWR_DD) Different DIMM:","22T"
+"Write to Read Delay (tWRRD_SG/TwrrdScL) Same Bank Group:","66T"
+"Write to Read Delay (tWRRD_DG/TwrrdScDlr) Different Bank Group:","50T"
+"Write to Read Delay (tWRRD_SD) Same DIMM:","12T"
+"Write to Read Delay (tWRRD_DD) Different DIMM:","12T"
+"Read to Precharge Delay (tRTP):","16T"
+"Write to Precharge Delay (tWTP):","76T"
+"Write Recovery Time (tWR):","65T"
+"RAS# to RAS# Delay (tRRD_L):","11T"
+"RAS# to RAS# Delay (tRRD_S):","8T"
+"Row Cycle Time (tRC):","106T"
+"Refresh Cycle Time (tRFC):","351T"
+"Four Activate Window (tFAW):","32T"
+
+Row: 0 [BANK 0/DIMM1] - 16 GB PC5-44800 DDR5 SDRAM Samsung M323R2GA3PB0-CWMOL
+
+"Module Number:","0"
+"Module Size:","16 GBytes"
+"Memory Type:","DDR5 SDRAM"
+"Module Type:","Unbuffered DIMM (UDIMM)"
+"Memory Speed:","2800.0 MHz (DDR5-5600 / PC5-44800)"
+"Module Manufacturer:","Samsung"
+"Module Part Number:","M323R2GA3PB0-CWMOL"
+"Module Revision:","0.0"
+"Module Serial Number:","3986252549 (056399ED)"
+"Module Manufacturing Date:","Year: 2023, Week: 44"
+"Module Manufacturing Location:","1"
+"SDRAM Manufacturer:","Samsung"
+"DRAM Steppping:","P-Die (5.0)"
+"Error Check/Correction:","None"
+"Rank Mix:","Symmetrical"
+"Row Address Bits:","16"
+"Column Address Bits:","10"
+"Module Density:","16384 Mb"
+"Dies Per Package:","1"
+"Device Width:","x8"
+"Number Of Bank Groups:","8"
+"Banks Per Group:","4"
+"Number Of Ranks:","1"
+"Module Device Width:","x4"
+"Channels Per DIMM:","x2"
+"Primary Bus Width:","x32"
+"Bus Extension:","None"
+"Module Voltage (VDD):","Nominal: 1.1V, Operable: 1.1V, Endurant: 1.1V"
+"Module Voltage (VDDQ):","Nominal: 1.1V, Operable: 1.1V, Endurant: 1.1V"
+"Module Voltage (VPP):","Nominal: 1.8V, Operable: 1.8V, Endurant: 1.8V"
+"Wide Temperature Sense:","Supported"
+"Bounded Fault:","Supported"
+"BL32:","Supported"
+"Non-Standard Core Timings:","Not Supported"
+"Minimum SDRAM Cycle Time (tCKAVGmin):","0.35700 ns (2800 MHz)"
+"Maximum SDRAM Cycle Time (tCKAVGmax):","1.01000 ns"
+"CAS# Latencies Supported:","22, 26, 28, 30, 32, 36, 40, 42, 46, 50"
+"Minimum CAS# Latency Time (tAAmin):","16.000 ns"
+"Minimum RAS# to CAS# Delay (tRCDmin):","16.000 ns"
+"Minimum Row Precharge Time (tRPmin):","16.000 ns"
+"Minimum Active to Precharge Time (tRASmin):","32.000 ns"
+"Supported Module Timing at 2800.0 MHz:","46-45-45-90"
+"Supported Module Timing at 2600.0 MHz:","42-42-42-84"
+"Supported Module Timing at 2400.0 MHz:","40-39-39-77"
+"Supported Module Timing at 2200.0 MHz:","36-36-36-71"
+"Supported Module Timing at 2000.0 MHz:","32-32-32-64"
+"Supported Module Timing at 1800.0 MHz:","30-29-29-58"
+"Supported Module Timing at 1600.0 MHz:","26-26-26-52"
+"Minimum Active to Active/Refresh Time (tRCmin):","48.000 ns"
+"Minimum Refresh Recovery Time Delay (tRFC1min):","295.000 ns"
+"Minimum Refresh Recovery Time Delay (tRFC2min):","160.000 ns"
+"Minimum Refresh Recovery Time Delay (tRFCsbmin):","130.000 ns"
+"Minimum Refresh Recovery Time Delay (tRFC1dlrmin):","0.000 ns"
+"Minimum Refresh Recovery Time Delay (tRFC2dlrmin):","0.000 ns"
+"Minimum Refresh Recovery Time Delay (tRFCsbdlrmin):","0.000 ns"
+"Activate to Activate Command Delay for Same Bank Group (tRRD_L):","5.000 ns"
+"Read to Read Command Delay for Same Bank Group (tCCD_L):","5.000 ns"
+"Write to Write Command Delay for Same Bank Group (tCCD_L_WR):","20.000 ns"
+"Write to Write Command Delay for Same Bank Group, Second Write not RMW (tCCD_L_WR2):","10.000 ns"
+"Four Activate Window (tFAW):","11.428 ns"
+"Write to Read Command Delay for Same Bank Group (tCCD_L_WTR):","10.000 ns"
+"Write to Read Command Delay for Different Bank Group (tCCD_S_WTR):","2.500 ns"
+"Read to Precharge Command Delay (tRTP):","7.500 ns"
+"SPD Manufacturer:","Montage Technology Group"
+"SPD Type:","SPD5118"
+"SPD Steppping:","1.5"
+"PMIC0 Device:","Present"
+"PMIC0 Manufacturer:","Samsung"
+"PMIC0 Device Type:","PMIC5100"
+"PMIC0 Stepping:","1.4"
+"PMIC0 Type:","Small PMIC (Low Current)"
+"PMIC0 Secure Mode:","Enabled"
+"Thermal Sensor 0:","Not Present"
+"Thermal Sensor 1:","Not Present"
+"DRAM Temperature Grade:","Extended (XT) : 0 - 95 C"
+"Heat Spreader:","Not Present"
+"Vin_bulk Fuse:","Not Present"
+"Vin_bulk Transient Voltage Suppression (TVS):","Not Present"
+"Vin_mgmt Transient Voltage Suppression (TVS):","Not Present"
+"Module Nominal Height:","31 - 32 mm"
+"Module Maximum Thickness (Front):","1 - 2 mm"
+"Module Maximum Thickness (Back):","<= 1 mm"
+
+Bus
+
+
+PCI Bus #0
+
+
+Intel Raptor Lake-S 8+12 - Host Bridge/DRAM Controller [B0]
+
+"Device Name:","Intel Raptor Lake-S 8+12 - Host Bridge/DRAM Controller [B0]"
+"Original Device Name:","Intel Raptor Lake-S 8+12 - Host Bridge/DRAM Controller [B0]"
+"Device Class:","Host-to-PCI Bridge"
+"Revision ID:","1 [B0]"
+"PCI Address (Bus:Device:Function) Number:","0:0:0"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_8086&DEV_A740&SUBSYS_8B26103C&REV_01"
+"Interrupt Line:","N/A"
+"Interrupt Pin:","N/A"
+"Memory Base Address 3","20000000"
+"Bus Mastering:","Enabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Capable"
+"Driver Manufacturer:","Microsoft"
+"Driver Description:","PCI standard host CPU bridge"
+"Driver Provider:","Microsoft"
+"Driver Version:","10.0.26100.1150"
+"Driver Date:","21-Jun-2006"
+"DeviceInstanceId","PCI\VEN_8086&DEV_A740&SUBSYS_8B26103C&REV_01\3&11583659&1&00"
+"Location Paths","PCIROOT(0)#PCI(0000)"
+
+Intel Raptor Lake-S - Integrated Graphics
+
+"Device Name:","Intel Raptor Lake-S - Integrated Graphics"
+"Original Device Name:","Intel Raptor Lake-S - Integrated Graphics"
+"Device Class:","VGA Compatible Adapter"
+"Revision ID:","4"
+"PCI Address (Bus:Device:Function) Number:","0:2:0"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_8086&DEV_A780&SUBSYS_8B26103C&REV_04"
+"Version:","2.0"
+"Current Link Width:","Not negotiated"
+"Maximum Link Speed:","5.0 GT/s"
+"Device/Port Type:","Root Complex Integrated Endpoint"
+"Slot Implemented:","No"
+"Emergency Power Reduction:","Not Supported"
+"Active State Power Management (ASPM) Support:","None"
+"Active State Power Management (ASPM) Status:","Disabled"
+"L0s Exit Latency:","< 64 ns"
+"L1 Exit Latency:","< 1 us"
+"Maximum Payload Size Supported:","128 bytes"
+"Maximum Payload Size:","128 bytes"
+"Resizable BAR Support:","Not Supported"
+"Interrupt Line:","N/A"
+"Interrupt Pin:","INTA#"
+"Memory Base Address 0","6002000000"
+"Memory Base Address 2","4000000000"
+"I/O Base Address 4","5000"
+"Bus Mastering:","Enabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Not Capable"
+"Driver Manufacturer:","Intel Corporation"
+"Driver Description:","Intel(R) UHD Graphics 770"
+"Driver Provider:","Intel Corporation"
+"Driver Version:","32.0.101.7077"
+"Driver Date:","16-Sep-2025"
+"DCH/UWD Driver:","Capable"
+"DeviceInstanceId","PCI\VEN_8086&DEV_A780&SUBSYS_8B26103C&REV_04\3&11583659&1&10"
+"Location Paths","PCIROOT(0)#PCI(0200)"
+
+Intel Volume Management Device (VMD) PCIe Compliance Function
+
+"Device Name:","Intel Volume Management Device (VMD) PCIe Compliance Function"
+"Original Device Name:","Intel Volume Management Device (VMD) PCIe Compliance Function"
+"Device Class:","Unknown Peripheral Device"
+"Revision ID:","0"
+"PCI Address (Bus:Device:Function) Number:","0:6:0"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_8086&DEV_09AB&SUBSYS_00000000&REV_00"
+"Interrupt Line:","N/A"
+"Interrupt Pin:","N/A"
+"Bus Mastering:","Disabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Not Capable"
+"Driver Manufacturer:","Intel Corporation"
+"Driver Description:","Intel RST VMD Managed Controller 09AB"
+"Driver Provider:","Intel Corporation"
+"Driver Version:","20.0.0.1038"
+"Driver Date:","29-Nov-2023"
+"DeviceInstanceId","PCI\VEN_8086&DEV_09AB&SUBSYS_00000000&REV_00\3&11583659&1&30"
+"Location Paths","PCIROOT(0)#PCI(0600)"
+
+Intel Raptor Lake - Gaussian Newton Algorithm (GNA) 3.0
+
+"Device Name:","Intel Raptor Lake - Gaussian Newton Algorithm (GNA) 3.0"
+"Original Device Name:","Intel Raptor Lake - Gaussian Newton Algorithm (GNA) 3.0"
+"Device Class:","Unknown Peripheral Device"
+"Revision ID:","1"
+"PCI Address (Bus:Device:Function) Number:","0:8:0"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_8086&DEV_A74F&SUBSYS_8B26103C&REV_01"
+"Interrupt Line:","N/A"
+"Interrupt Pin:","INTA#"
+"Memory Base Address 0","7FFFEFB000"
+"Bus Mastering:","Disabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Not Capable"
+"Driver Manufacturer:","Intel Corporation"
+"Driver Description:","Intel(R) GNA Scoring Accelerator module"
+"Driver Provider:","Intel Corporation"
+"Driver Version:","3.5.0.1578"
+"Driver Date:","14-Nov-2023"
+"DeviceInstanceId","PCI\VEN_8086&DEV_A74F&SUBSYS_8B26103C&REV_01\3&11583659&1&40"
+"Location Paths","PCIROOT(0)#PCI(0800)"
+
+Intel Raptor Lake - Crash-log and Telemetry
+
+"Device Name:","Intel Raptor Lake - Crash-log and Telemetry"
+"Original Device Name:","Intel Raptor Lake - Crash-log and Telemetry"
+"Device Class:","Other Data Acquisition/Signal Processing Controller"
+"Revision ID:","1"
+"PCI Address (Bus:Device:Function) Number:","0:10:0"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_8086&DEV_A77D&SUBSYS_00000000&REV_01"
+"Version:","2.0"
+"Current Link Width:","Not negotiated"
+"Maximum Link Speed:","5.0 GT/s"
+"Device/Port Type:","Root Complex Integrated Endpoint"
+"Slot Implemented:","No"
+"Emergency Power Reduction:","Not Supported"
+"Active State Power Management (ASPM) Support:","None"
+"Active State Power Management (ASPM) Status:","Disabled"
+"L0s Exit Latency:","< 64 ns"
+"L1 Exit Latency:","< 1 us"
+"Maximum Payload Size Supported:","128 bytes"
+"Maximum Payload Size:","128 bytes"
+"Resizable BAR Support:","Not Supported"
+"Interrupt Line:","N/A"
+"Interrupt Pin:","N/A"
+"Memory Base Address 0","6003210000"
+"Bus Mastering:","Disabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Not Capable"
+"Driver Manufacturer:","Intel(R) Platform Monitoring Technology Device"
+"Driver Description:","Intel(R) Platform Monitoring Technology Driver"
+"Driver Provider:","Intel(R) Platform Monitoring Technology Device"
+"Driver Version:","10.0.26100.8328"
+"Driver Date:","21-Jun-2006"
+"DeviceInstanceId","PCI\VEN_8086&DEV_A77D&SUBSYS_00000000&REV_01\3&11583659&1&50"
+"Location Paths","PCIROOT(0)#PCI(0A00)"
+
+Intel Raptor Lake - Volume Management Device (VMD) NVMe RAID Controller
+
+"Device Name:","Intel Raptor Lake - Volume Management Device (VMD) NVMe RAID Controller"
+"Original Device Name:","Intel Raptor Lake - Volume Management Device (VMD) NVMe RAID Controller"
+"Device Class:","RAID controller"
+"Revision ID:","0"
+"PCI Address (Bus:Device:Function) Number:","0:14:0"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_8086&DEV_A77F&SUBSYS_00008086&REV_00"
+"Version:","2.0"
+"Current Link Width:","Not negotiated"
+"Maximum Link Speed:","5.0 GT/s"
+"Device/Port Type:","Root Complex Integrated Endpoint"
+"Slot Implemented:","No"
+"Emergency Power Reduction:","Not Supported"
+"Active State Power Management (ASPM) Support:","None"
+"Active State Power Management (ASPM) Status:","Disabled"
+"L0s Exit Latency:","< 64 ns"
+"L1 Exit Latency:","< 1 us"
+"Maximum Payload Size Supported:","128 bytes"
+"Maximum Payload Size:","128 bytes"
+"Resizable BAR Support:","Not Supported"
+"Interrupt Line:","N/A"
+"Interrupt Pin:","N/A"
+"Memory Base Address 0","6000000000"
+"Memory Base Address 2","82000000"
+"Memory Base Address 4","6003100000"
+"Bus Mastering:","Enabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Not Capable"
+"Driver Manufacturer:","Intel Corporation"
+"Driver Description:","Intel RST VMD Controller A77F"
+"Driver Provider:","Intel Corporation"
+"Driver Version:","20.0.0.1038"
+"Driver Date:","29-Nov-2023"
+"DeviceInstanceId","PCI\VEN_8086&DEV_A77F&SUBSYS_00008086&REV_00\3&11583659&1&70"
+"Location Paths","PCIROOT(0)#PCI(0E00)"
+
+Intel Raptor Lake-S PCH - USB 3.2 Gen 2x2 (20 Gb/s) xHCI Host Controller
+
+"Device Name:","Intel Raptor Lake-S PCH - USB 3.2 Gen 2x2 (20 Gb/s) xHCI Host Controller"
+"Original Device Name:","Intel Raptor Lake-S PCH - USB 3.2 Gen 2x2 (20 Gb/s) xHCI Host Controller"
+"Device Class:","USB xHCI Controller"
+"Revision ID:","11"
+"PCI Address (Bus:Device:Function) Number:","0:20:0"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_8086&DEV_7A60&SUBSYS_8B26103C&REV_11"
+"Interrupt Line:","N/A"
+"Interrupt Pin:","INTA#"
+"Memory Base Address 0","6003200000"
+"Bus Mastering:","Enabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Capable"
+"USB Version Supported:","3.2"
+"Driver Manufacturer:","Microsoft"
+"Driver Description:","USB xHCI Compliant Host Controller"
+"Driver Provider:","Microsoft"
+"Driver Version:","10.0.26100.8328"
+"Driver Date:","27-Apr-2026"
+"DeviceInstanceId","PCI\VEN_8086&DEV_7A60&SUBSYS_8B26103C&REV_11\3&11583659&1&A0"
+"Location Paths","PCIROOT(0)#PCI(1400)"
+
+USB Root Hub
+
+
+[Port1] : No Device Connected
+
+
+[Port2] : No Device Connected
+
+
+[Port3] : No Device Connected
+
+
+[Port4] : HP, PID=584A
+
+"Device Manufacturer:","PixArt"
+"Product Name:","HP 125 USB Optical Mouse"
+"Serial Number:","N/A"
+"USB Version Supported:","2.00"
+"USB Speed Capable:","USB 2.0 High-speed"
+"USB Speed Connected:","USB 1.1 Low-speed"
+"Maximum Current:","100 mA"
+"Driver Description:","USB Input Device"
+"Hardware ID:","USB\VID_03F0&PID_584A"
+"Driver Manufacturer:","Microsoft"
+"Driver Description:","USB Input Device"
+"Driver Provider:","Microsoft"
+"Driver Version:","10.0.26100.8328"
+"Driver Date:","21-Jun-2006"
+"DeviceInstanceId","USB\VID_03F0&PID_584A\5&39F2709E&0&4"
+"Location Paths","PCIROOT(0)#PCI(1400)#USBROOT(0)#USB(4)"
+
+[Port5] : No Device Connected
+
+
+[Port6] : No Device Connected
+
+
+[Port7] : No Device Connected
+
+
+[Port8] : No Device Connected
+
+
+[Port9] : HP, PID=564A
+
+"Device Manufacturer:","LITEON Technology Corp"
+"Product Name:","HP 125 Wired Keyboard"
+"Serial Number:","N/A"
+"USB Version Supported:","1.10"
+"USB Speed Capable:","USB 1.1 Low-speed"
+"USB Speed Connected:","USB 1.1 Low-speed"
+"Maximum Current:","100 mA"
+"Driver Description:","USB Composite Device"
+"Hardware ID:","USB\VID_03F0&PID_564A"
+"Driver Manufacturer:","Microsoft"
+"Driver Description:","USB Composite Device"
+"Driver Provider:","Microsoft"
+"Driver Version:","10.0.26100.8328"
+"Driver Date:","21-Jun-2006"
+"DeviceInstanceId","USB\VID_03F0&PID_564A\5&39F2709E&0&9"
+"Location Paths","PCIROOT(0)#PCI(1400)#USBROOT(0)#USB(9)"
+
+[Port10] : No Device Connected
+
+
+[Port11] : No Device Connected
+
+
+[Port12] : No Device Connected
+
+
+[Port13] : No Device Connected
+
+
+[Port14] : Realtek Semiconductor, PID=B85C
+
+"Device Manufacturer:","Realtek Semiconductor"
+"Product Name:","Realtek Semiconductor, PID=B85C"
+"Serial Number:","-"
+"USB Version Supported:","1.00"
+"USB Speed Capable:","USB 1.1 Full-speed"
+"USB Speed Connected:","USB 1.1 Full-speed"
+"Maximum Current:","500 mA"
+"Driver Description:","Realtek Wireless Bluetooth Adapter"
+"Hardware ID:","USB\VID_0BDA&PID_B85C"
+"Driver Manufacturer:","Realtek Semiconductor Corp."
+"Driver Description:","Realtek Wireless Bluetooth Adapter"
+"Driver Provider:","Realtek Semiconductor Corp."
+"Driver Version:","18.4024.2503.2700"
+"Driver Date:","27-Mar-2025"
+"DeviceInstanceId","USB\VID_0BDA&PID_B85C\00E04C000001"
+"Location Paths","PCIROOT(0)#PCI(1400)#USBROOT(0)#USB(14)"
+
+[Port15] : No Device Connected
+
+
+[Port16] : No Device Connected
+
+
+[Port17] : No Device Connected
+
+
+[Port18] : No Device Connected
+
+
+[Port19] : No Device Connected
+
+
+[Port20] : No Device Connected
+
+
+[Port21] : No Device Connected
+
+
+[Port22] : No Device Connected
+
+
+[Port23] : No Device Connected
+
+
+[Port24] : No Device Connected
+
+
+[Port25] : No Device Connected
+
+
+[Port26] : No Device Connected
+
+
+Intel Raptor Lake-S PCH - Shared SRAM
+
+"Device Name:","Intel Raptor Lake-S PCH - Shared SRAM"
+"Original Device Name:","Intel Raptor Lake-S PCH - Shared SRAM"
+"Device Class:","RAM/Memory Controller"
+"Revision ID:","11"
+"PCI Address (Bus:Device:Function) Number:","0:20:2"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_8086&DEV_7A27&SUBSYS_00000000&REV_11"
+"Interrupt Line:","N/A"
+"Interrupt Pin:","N/A"
+"Memory Base Address 0","6003224000"
+"Memory Base Address 2","600322B000"
+"Bus Mastering:","Disabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Not Capable"
+"Driver Manufacturer:","INTEL"
+"Driver Description:","Intel(R) Shared SRAM - 7A27"
+"Driver Provider:","INTEL"
+"Driver Version:","10.1.46.5"
+"DeviceInstanceId","PCI\VEN_8086&DEV_7A27&SUBSYS_00000000&REV_11\3&11583659&1&A2"
+"Location Paths","PCIROOT(0)#PCI(1402)"
+
+Intel Raptor Lake-S PCH - I2C Controller #0
+
+"Device Name:","Intel Raptor Lake-S PCH - I2C Controller #0"
+"Original Device Name:","Intel Raptor Lake-S PCH - I2C Controller #0"
+"Device Class:","Other Serial Bus Controller"
+"Revision ID:","11"
+"PCI Address (Bus:Device:Function) Number:","0:21:0"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_8086&DEV_7A4C&SUBSYS_8B26103C&REV_11"
+"Interrupt Line:","IRQ27"
+"Interrupt Pin:","INTA#"
+"Memory Base Address 0","0"
+"Bus Mastering:","Disabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Not Capable"
+"Driver Manufacturer:","Intel Corporation"
+"Driver Description:","Intel(R) Serial IO I2C Host Controller - 7A4C"
+"Driver Provider:","Intel Corporation"
+"Driver Version:","30.100.2417.30"
+"Driver Date:","24-Apr-2024"
+"DeviceInstanceId","PCI\VEN_8086&DEV_7A4C&SUBSYS_8B26103C&REV_11\3&11583659&1&A8"
+"Location Paths","PCIROOT(0)#PCI(1500)"
+
+Intel Raptor Lake-S PCH - Intel CSME: HECI #1
+
+"Device Name:","Intel Raptor Lake-S PCH - Intel CSME: HECI #1"
+"Original Device Name:","Intel Raptor Lake-S PCH - Intel CSME: HECI #1"
+"Device Class:","Other Communication Device"
+"Revision ID:","11"
+"PCI Address (Bus:Device:Function) Number:","0:22:0"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_8086&DEV_7A68&SUBSYS_8B26103C&REV_11"
+"Interrupt Line:","N/A"
+"Interrupt Pin:","INTA#"
+"Memory Base Address 0","7FFFEF9000"
+"Bus Mastering:","Enabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Not Capable"
+"Driver Manufacturer:","Intel"
+"Driver Description:","Intel(R) Management Engine Interface #1"
+"Driver Provider:","Intel"
+"Driver Version:","2517.8.1.0"
+"Driver Date:","24-Apr-2025"
+"DeviceInstanceId","PCI\VEN_8086&DEV_7A68&SUBSYS_8B26103C&REV_11\3&11583659&1&B0"
+"Location Paths","PCIROOT(0)#PCI(1600)"
+
+Intel Volume Management Device (VMD) PCIe Compliance Function
+
+"Device Name:","Intel Volume Management Device (VMD) PCIe Compliance Function"
+"Original Device Name:","Intel Volume Management Device (VMD) PCIe Compliance Function"
+"Device Class:","Unknown Peripheral Device"
+"Revision ID:","0"
+"PCI Address (Bus:Device:Function) Number:","0:23:0"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_8086&DEV_09AB&SUBSYS_00000000&REV_00"
+"Interrupt Line:","N/A"
+"Interrupt Pin:","N/A"
+"Bus Mastering:","Disabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Not Capable"
+"Driver Manufacturer:","Intel Corporation"
+"Driver Description:","Intel RST VMD Managed Controller 09AB"
+"Driver Provider:","Intel Corporation"
+"Driver Version:","20.0.0.1038"
+"Driver Date:","29-Nov-2023"
+"DeviceInstanceId","PCI\VEN_8086&DEV_09AB&SUBSYS_00000000&REV_00\3&11583659&1&B8"
+"Location Paths","PCIROOT(0)#PCI(1700)"
+
+Intel Raptor Lake-S PCH - PCI Express Root Port #7
+
+"Device Name:","Intel Raptor Lake-S PCH - PCI Express Root Port #7"
+"Original Device Name:","Intel Raptor Lake-S PCH - PCI Express Root Port #7"
+"Device Class:","PCI-to-PCI Bridge"
+"Revision ID:","11"
+"PCI Address (Bus:Device:Function) Number:","0:28:0"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_8086&DEV_7A3E&SUBSYS_00000000&REV_11"
+"Version:","4.0"
+"Maximum Link Width:","x1"
+"Current Link Width:","x1"
+"Maximum Link Speed:","16.0 GT/s"
+"Current Link Speed:","2.5 GT/s"
+"Device/Port Type:","Root Port of PCI Express Root Complex"
+"Slot Implemented:","Yes"
+"Hot-Plug:","Not Capable"
+"Hot-Plug Surprise:","Not Capable"
+"Slot Power Limit:","10.000 W"
+"Emergency Power Reduction:","Not Supported"
+"Active State Power Management (ASPM) Support:","L1"
+"Active State Power Management (ASPM) Status:","L1 Entry"
+"L0s Exit Latency:","512 ns - 1 us"
+"L1 Exit Latency:","32 - 64 us"
+"Maximum Payload Size Supported:","256 bytes"
+"Maximum Payload Size:","128 bytes"
+"Resizable BAR Support:","Not Supported"
+"Interrupt Line:","N/A"
+"Interrupt Pin:","INTC#"
+"Bus Mastering:","Enabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Not Capable"
+"Driver Manufacturer:","INTEL"
+"Driver Description:","Intel(R) PCI Express Root Port #7 - 7A3E"
+"Driver Provider:","INTEL"
+"Driver Version:","10.1.46.5"
+"DeviceInstanceId","PCI\VEN_8086&DEV_7A3E&SUBSYS_8B26103C&REV_11\3&11583659&1&E0"
+"Location Paths","PCIROOT(0)#PCI(1C00)"
+
+PCI Express x1 Bus #1
+
+
+RealTek Semiconductor RTL8168/8111 PCI-E Gigabit Ethernet NIC
+
+"Device Name:","RealTek Semiconductor RTL8168/8111 PCI-E Gigabit Ethernet NIC"
+"Original Device Name:","RealTek Semiconductor RTL8168/8111 PCI-E Gigabit Ethernet NIC"
+"Device Class:","Ethernet Adapter"
+"Revision ID:","15"
+"PCI Address (Bus:Device:Function) Number:","1:0:0"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_10EC&DEV_8168&SUBSYS_8B26103C&REV_15"
+"Version:","1.1"
+"Maximum Link Width:","x1"
+"Current Link Width:","x1"
+"Maximum Link Speed:","2.5 GT/s"
+"Current Link Speed:","2.5 GT/s"
+"Device/Port Type:","PCI Express Endpoint"
+"Slot Implemented:","No"
+"Emergency Power Reduction:","Not Supported"
+"Active State Power Management (ASPM) Support:","L0s and L1"
+"Active State Power Management (ASPM) Status:","Disabled"
+"L0s Exit Latency:",">4 us"
+"L1 Exit Latency:","32 - 64 us"
+"Maximum Payload Size Supported:","128 bytes"
+"Maximum Payload Size:","128 bytes"
+"Resizable BAR Support:","Not Supported"
+"Interrupt Line:","N/A"
+"Interrupt Pin:","INTA#"
+"I/O Base Address 0","4000"
+"Memory Base Address 2","84104000"
+"Memory Base Address 4","84100000"
+"Bus Mastering:","Enabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Not Capable"
+"Driver Manufacturer:","Realtek"
+"Driver Description:","Realtek PCIe GbE Family Controller"
+"Driver Provider:","Realtek"
+"Driver Version:","10.73.815.2024"
+"Driver Date:","15-Aug-2024"
+"DeviceInstanceId","PCI\VEN_10EC&DEV_8168&SUBSYS_8B26103C&REV_15\01000000684CE00000"
+"Location Paths","PCIROOT(0)#PCI(1C00)#PCI(0000)"
+
+Intel Raptor Lake-S PCH - PCI Express Root Port #8
+
+"Device Name:","Intel Raptor Lake-S PCH - PCI Express Root Port #8"
+"Original Device Name:","Intel Raptor Lake-S PCH - PCI Express Root Port #8"
+"Device Class:","PCI-to-PCI Bridge"
+"Revision ID:","11"
+"PCI Address (Bus:Device:Function) Number:","0:28:7"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_8086&DEV_7A3F&SUBSYS_00000000&REV_11"
+"Version:","4.0"
+"Maximum Link Width:","x1"
+"Current Link Width:","x1"
+"Maximum Link Speed:","16.0 GT/s"
+"Current Link Speed:","2.5 GT/s"
+"Device/Port Type:","Root Port of PCI Express Root Complex"
+"Slot Implemented:","Yes"
+"Hot-Plug:","Not Capable"
+"Hot-Plug Surprise:","Not Capable"
+"Slot Power Limit:","10.000 W"
+"Emergency Power Reduction:","Not Supported"
+"Active State Power Management (ASPM) Support:","L1"
+"Active State Power Management (ASPM) Status:","L1 Entry"
+"L0s Exit Latency:","512 ns - 1 us"
+"L1 Exit Latency:","32 - 64 us"
+"Maximum Payload Size Supported:","256 bytes"
+"Maximum Payload Size:","256 bytes"
+"Resizable BAR Support:","Not Supported"
+"Interrupt Line:","N/A"
+"Interrupt Pin:","INTD#"
+"Bus Mastering:","Enabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Not Capable"
+"Driver Manufacturer:","INTEL"
+"Driver Description:","Intel(R) PCI Express Root Port #8 - 7A3F"
+"Driver Provider:","INTEL"
+"Driver Version:","10.1.46.5"
+"DeviceInstanceId","PCI\VEN_8086&DEV_7A3F&SUBSYS_8B26103C&REV_11\3&11583659&1&E7"
+"Location Paths","PCIROOT(0)#PCI(1C07)"
+
+PCI Express x1 Bus #2
+
+
+RealTek Semiconductor RTL8852BE WiFi 6 802.11ax PCIe Adapter
+
+"Device Name:","RealTek Semiconductor RTL8852BE WiFi 6 802.11ax PCIe Adapter"
+"Original Device Name:","RealTek Semiconductor RTL8852BE WiFi 6 802.11ax PCIe Adapter"
+"Device Class:","Other Network Adapter"
+"Revision ID:","0"
+"PCI Address (Bus:Device:Function) Number:","2:0:0"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_10EC&DEV_B852&SUBSYS_88E3103C&REV_00"
+"Version:","1.1"
+"Maximum Link Width:","x1"
+"Current Link Width:","x1"
+"Maximum Link Speed:","2.5 GT/s"
+"Current Link Speed:","2.5 GT/s"
+"Device/Port Type:","PCI Express Endpoint"
+"Slot Implemented:","No"
+"Emergency Power Reduction:","Not Supported"
+"Active State Power Management (ASPM) Support:","L0s and L1"
+"Active State Power Management (ASPM) Status:","L1 Entry"
+"L0s Exit Latency:","2 - 4 us"
+"L1 Exit Latency:","32 - 64 us"
+"Maximum Payload Size Supported:","256 bytes"
+"Maximum Payload Size:","256 bytes"
+"Resizable BAR Support:","Not Supported"
+"Interrupt Line:","N/A"
+"Interrupt Pin:","INTA#"
+"I/O Base Address 0","3000"
+"Memory Base Address 2","84000000"
+"Bus Mastering:","Disabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Not Capable"
+"Driver Manufacturer:","Realtek Semiconductor Corp."
+"Driver Description:","Realtek RTL8852BE WiFi 6 802.11ax PCIe Adapter"
+"Driver Provider:","Realtek Semiconductor Corp."
+"Driver Version:","6001.15.161.0"
+"Driver Date:","23-Sep-2025"
+"DeviceInstanceId","PCI\VEN_10EC&DEV_B852&SUBSYS_88E3103C&REV_00\00E04CFFFE88520100"
+"Location Paths","PCIROOT(0)#PCI(1C07)#PCI(0000)"
+
+Intel Raptor Lake-S PCH - eSPI Controller
+
+"Device Name:","Intel Raptor Lake-S PCH - eSPI Controller"
+"Original Device Name:","Intel Raptor Lake-S PCH - eSPI Controller"
+"Device Class:","PCI-to-ISA Bridge"
+"Revision ID:","11"
+"PCI Address (Bus:Device:Function) Number:","0:31:0"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_8086&DEV_7A05&SUBSYS_8B26103C&REV_11"
+"Interrupt Line:","N/A"
+"Interrupt Pin:","N/A"
+"Bus Mastering:","Enabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Not Capable"
+"Driver Manufacturer:","INTEL"
+"Driver Description:","Intel(R) LPC Controller/eSPI Controller - 7A05"
+"Driver Provider:","INTEL"
+"Driver Version:","10.1.46.5"
+"DeviceInstanceId","PCI\VEN_8086&DEV_7A05&SUBSYS_8B26103C&REV_11\3&11583659&1&F8"
+"Location Paths","PCIROOT(0)#PCI(1F00)"
+
+Intel Raptor Lake-S PCH - cAVS (Audio, Voice, Speech)
+
+"Device Name:","Intel Raptor Lake-S PCH - cAVS (Audio, Voice, Speech)"
+"Original Device Name:","Intel Raptor Lake-S PCH - cAVS (Audio, Voice, Speech)"
+"Device Class:","High Definition Audio"
+"Revision ID:","11"
+"PCI Address (Bus:Device:Function) Number:","0:31:3"
+"PCI Latency Timer:","32"
+"Hardware ID:","PCI\VEN_8086&DEV_7A50&SUBSYS_8B26103C&REV_11"
+"Interrupt Line:","IRQ17"
+"Interrupt Pin:","INTB#"
+"Memory Base Address 0","7FFFEFC000"
+"Memory Base Address 4","7FFFF00000"
+"Bus Mastering:","Disabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Not Capable"
+"Driver Manufacturer:","Microsoft"
+"Driver Description:","High Definition Audio Controller"
+"Driver Provider:","Microsoft"
+"Driver Version:","10.0.26100.8328"
+"Driver Date:","27-Apr-2026"
+"DeviceInstanceId","PCI\VEN_8086&DEV_7A50&SUBSYS_8B26103C&REV_11\3&11583659&1&FB"
+"Location Paths","PCIROOT(0)#PCI(1F03)"
+
+Intel Raptor Lake-S PCH - SMBus Host Controller
+
+"Device Name:","Intel Raptor Lake-S PCH - SMBus Host Controller"
+"Original Device Name:","Intel Raptor Lake-S PCH - SMBus Host Controller"
+"Device Class:","SMBus (System Management Bus)"
+"Revision ID:","11"
+"PCI Address (Bus:Device:Function) Number:","0:31:4"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_8086&DEV_7A23&SUBSYS_8B26103C&REV_11"
+"Interrupt Line:","N/A"
+"Interrupt Pin:","INTC#"
+"Memory Base Address 0","6003228000"
+"I/O Base Address 4","EFA0"
+"Bus Mastering:","Disabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Capable"
+"Driver Manufacturer:","INTEL"
+"Driver Description:","Intel(R) SMBus - 7A23"
+"Driver Provider:","INTEL"
+"Driver Version:","10.1.46.5"
+"DeviceInstanceId","PCI\VEN_8086&DEV_7A23&SUBSYS_8B26103C&REV_11\3&11583659&1&FC"
+"Location Paths","PCIROOT(0)#PCI(1F04)"
+
+Intel Raptor Lake-S PCH - SPI (flash) Controller
+
+"Device Name:","Intel Raptor Lake-S PCH - SPI (flash) Controller"
+"Original Device Name:","Intel Raptor Lake-S PCH - SPI (flash) Controller"
+"Device Class:","Other Serial Bus Controller"
+"Revision ID:","11"
+"PCI Address (Bus:Device:Function) Number:","0:31:5"
+"PCI Latency Timer:","0"
+"Hardware ID:","PCI\VEN_8086&DEV_7A24&SUBSYS_8B26103C&REV_11"
+"Interrupt Line:","N/A"
+"Interrupt Pin:","N/A"
+"Memory Base Address 0","FE010000"
+"Bus Mastering:","Disabled"
+"Running At 66 MHz:","Not Capable"
+"Fast Back-to-Back Transactions:","Not Capable"
+"Driver Manufacturer:","INTEL"
+"Driver Description:","Intel(R) SPI (flash) Controller - 7A24"
+"Driver Provider:","INTEL"
+"Driver Version:","10.1.46.5"
+"DeviceInstanceId","PCI\VEN_8086&DEV_7A24&SUBSYS_8B26103C&REV_11\3&11583659&1&FD"
+"Location Paths","PCIROOT(0)#PCI(1F05)"
+
+Video Adapter
+
+
+Intel UHD Graphics
+
+"Video Chipset:","Intel UHD Graphics"
+"Video Chipset Codename:","Raptor Lake-S/HX GT1"
+"Video Memory:","8359248 KBytes of SDRAM"
+"Video Card:","Intel Raptor Lake-S - Integrated Graphics [Hewlett-Packard]"
+"Video Bus:","PCIe v2.0 x0 (5.0 GT/s) @ [DISABLED]"
+"GPU Type:","Integrated"
+"Video RAMDAC:","Internal"
+"Graphics Processor Clock:","700.0 MHz"
+"Graphics Processor Clock (Maximum):","1600.0 MHz"
+"Graphics Memory Clock:","2194.0 MHz"
+"Graphics Memory Bus Width:","64-bit"
+"Number Of ALUs (cores):","256"
+"Number Of EUs (Execution Units):","32"
+"Number Of Xe Cores:","2"
+"Firmware Version:","17.0.1081"
+"Resizable BAR (ReBAR) Support:","Not Supported"
+"Hardware ID:","PCI\VEN_8086&DEV_A780&SUBSYS_8B26103C&REV_04"
+"PCI Location (Bus:Dev:Fnc):","0:02:0"
+"Driver Manufacturer:","Intel Corporation"
+"Driver Description:","Intel(R) UHD Graphics 770"
+"Driver Provider:","Intel Corporation"
+"Driver Version:","32.0.101.7077"
+"Driver Date:","16-Sep-2025"
+"DCH/UWD Driver:","Capable"
+"DeviceInstanceId","PCI\VEN_8086&DEV_A780&SUBSYS_8B26103C&REV_04\3&11583659&1&10"
+"Location Paths","PCIROOT(0)#PCI(0200)"
+
+Monitor
+
+
+Acer [Unknown Model: ACR051A]
+
+"Monitor Name:","Acer [Unknown Model: ACR051A]"
+"Monitor Name (Manuf):","Acer V206HQLB"
+"Serial Number:","LXKST0014244 "
+"Date Of Manufacture:","Week: 48, Year: 2019"
+"Monitor Hardware ID:","Monitor\ACR051A"
+"Max. Vertical Size:","24 cm"
+"Max. Horizontal Size:","43 cm"
+"Horizontal Frequency:","30 - 80 kHz"
+"Vertical Frequency:","55 - 76 Hz"
+"Maximum Pixel Clock:","140 MHz"
+"Input Signal:","Analog: 0.700 V / 0.000 V (0.700 V p-p)"
+"Display Type:","RGB color"
+"Gamma Factor:","2.20"
+"Standby:","Not Supported"
+"Suspend:","Not Supported"
+"Active Off:","Supported"
+"Standard Colour Space (sRGB) Default:","Not Supported"
+"Preferred Timing Mode:","Supported"
+"Default GTF (Continuous Frequency):","Not Supported"
+"Serration VSync:","Not Supported"
+"Sync On Green:","Not Supported"
+"Composite Sync:","Not Supported"
+"Separate Syncs:","Supported"
+"Blank-to-black Setup:","Not Supported"
+"1280 x 720","60 Hz"
+"1280 x 800","60 Hz"
+"1366 x 768","434 x 236 mm, Pixel Clock 85.50 MHz"
+"Red [x,y]:"," 0.6436, 0.3330"
+"Green [x,y]:"," 0.3223, 0.6230"
+"Blue [x,y]:"," 0.1553, 0.0576"
+"White [x,y]:"," 0.3135, 0.3291"
+"sRGB Coverage:","102.678 %"
+"AdobeRGB Coverage:","76.117 %"
+"DCI-P3 Coverage:","75.691 %"
+"NTSC Coverage:","72.725 %"
+"BT.2020 Coverage:","54.303 %"
+"HDR Support:","Not Supported"
+"HDR10+ Support:","Not Supported"
+"AMD FreeSync Support:","Not Supported"
+"NVIDIA G-Sync Support:","Not Supported"
+"HDMI AdaptiveSync Support:","Not Supported"
+"VESA AdaptiveSync Support:","Not Supported"
+"Driver Manufacturer:","Microsoft"
+"Driver Description:","Generic PnP Monitor"
+"Driver Provider:","Microsoft"
+"Driver Version:","10.0.26100.8328"
+"Driver Date:","21-Jun-2006"
+"DeviceInstanceId","DISPLAY\ACR051A\4&1368E328&0&UID64"
+
+HP [Unknown Model: HPN3A8E]
+
+"Monitor Name:","HP [Unknown Model: HPN3A8E]"
+"Monitor Name (Manuf):","HP 324pf     "
+"Serial Number:","1H35371VWZ   "
+"Date Of Manufacture:","Week: 37, Year: 2025"
+"Monitor Hardware ID:","Monitor\HPN3A8E"
+"Max. Vertical Size:","30 cm"
+"Max. Horizontal Size:","53 cm"
+"Horizontal Frequency:","30 - 115 kHz"
+"Vertical Frequency:","50 - 100 Hz"
+"Maximum Pixel Clock:","300 MHz"
+"Input Signal:","Digital"
+"Gamma Factor:","2.20"
+"Standby:","Not Supported"
+"Suspend:","Not Supported"
+"Active Off:","Supported"
+"Standard Colour Space (sRGB) Default:","Not Supported"
+"Preferred Timing Mode:","Supported"
+"Default GTF (Continuous Frequency):","Not Supported"
+"DFP 1.x Compatible:","No"
+"1920 x 1080","60 Hz"
+"1600 x 900","60 Hz"
+"1280 x 720","60 Hz"
+"1680 x 1050","60 Hz"
+"1440 x 900","60 Hz"
+"1280 x 800","60 Hz"
+"1280 x 1024","60 Hz"
+"1920 x 1080","527 x 296 mm, Pixel Clock 148.50 MHz"
+"Red [x,y]:"," 0.6602, 0.3291"
+"Green [x,y]:"," 0.2861, 0.6211"
+"Blue [x,y]:"," 0.1436, 0.0537"
+"White [x,y]:"," 0.3135, 0.3291"
+"sRGB Coverage:","113.274 %"
+"AdobeRGB Coverage:","83.972 %"
+"DCI-P3 Coverage:","83.502 %"
+"NTSC Coverage:","80.230 %"
+"BT.2020 Coverage:","59.907 %"
+"HDR Support:","Not Supported"
+"HDR10+ Support:","Not Supported"
+"AMD FreeSync Support:","Not Supported"
+"NVIDIA G-Sync Support:","Not Supported"
+"HDMI AdaptiveSync Support:","Not Supported"
+"VESA AdaptiveSync Support:","Not Supported"
+"Driver Manufacturer:","Microsoft"
+"Driver Description:","Generic PnP Monitor"
+"Driver Provider:","Microsoft"
+"Driver Version:","10.0.26100.8328"
+"Driver Date:","21-Jun-2006"
+"DeviceInstanceId","DISPLAY\HPN3A8E\4&1368E328&0&UID36916"
+
+Drives
+
+
+(S)ATA/ATAPI Drives
+
+
+NVMe Drives
+
+
+WD PC SN5000S SDEPNSJ-512G-1006
+
+"Drive Controller:","NVMe @ VMD"
+"Host Controller:","Intel Raptor Lake - Volume Management Device (VMD) NVMe RAID Controller"
+"Drive Model:","WD PC SN5000S SDEPNSJ-512G-1006"
+"Drive Serial Number:","244751804359"
+"Drive Firmware Revision:","HPS1N5A"
+"NVMe Version Supported:","v2.0"
+"Drive Capacity:","488,386 MBytes (512 GB)"
+"Drive Capacity [MB]:","488386"
+"SCSI Address:","0:2:0:0"
+"Drive Letter(s):","C:"
+"Volatile Write Cache:","Present"
+"Compare Command:","Supported"
+"Write Uncorrectable Command:","Supported"
+"Dataset Management:","Supported"
+"Write Zeroes:","Supported"
+"Save field set to a non-zero value:","Supported"
+"Reservations:","Not Supported"
+"Timestamp:","Supported"
+"Autonomous Power State Transitions:","Supported"
+"Host Memory Buffer (HMB) Capability:","Supported"
+"Host Memory Buffer (HMB) Minimum Size:","3292 KBytes"
+"Host Memory Buffer (HMB) Preferred Size:","64 MBytes"
+"Host Memory Buffer (HMB) Status:","Disabled"
+"Host Memory Buffer (HMB) Enabled Size:","64 MBytes"
+"NVM Command Set:","Not Supported"
+"Key Value (KV) Command Set:","Not Supported"
+"Zoned Namespace (ZNS) Command Set:","Not Supported"
+"Subsystem Local Memory Command Set:","Not Supported"
+"Computational Programs Namespace Command Set:","Not Supported"
+"Available Space Below Threshold:","OK"
+"Temperature Exceeded Critical Threshold:","OK"
+"Device Reliablity Degraded:","OK"
+"Media In Read Only Mode:","OK"
+"Volatile Memory Backup Device Failed:","OK"
+"Drive Temperature:","37 °C"
+"Warning Temperature Threshold:","84 °C"
+"Critical Temperature Threshold:","88 °C"
+"Time Above Warning Temperature Threshold:","0 minutes"
+"Time Above Critical Temperature Threshold:","0 minutes"
+"Spare Capacity Available:","100%"
+"Device Health:","99%"
+"Power Cycles:","145"
+"Power On Hours:","184 hours"
+"Unsafe Shutdowns:","52"
+"Media Errors:","0"
+"Total Host Reads:","4.07 TBytes"
+"Total Host Writes:","4.94 TBytes"
+
+Audio
+
+
+Intel Raptor Lake-S PCH - cAVS (Audio, Voice, Speech)
+
+"Audio Adapter:","Intel Raptor Lake-S PCH - cAVS (Audio, Voice, Speech)"
+"Audio Controller Hardware ID:","PCI\VEN_8086&DEV_7A50&SUBSYS_8B26103C&REV_11"
+"High Definition Audio Codec:","RealTek ALC897"
+"Audio Codec Hardware ID:","HDAUDIO\FUNC_01&VEN_10EC&DEV_0897&SUBSYS_103C8B26&REV_1004"
+"Driver Manufacturer:","Realtek Semiconductor Corp."
+"Driver Description:","Realtek High Definition Audio"
+"Driver Provider:","Realtek Semiconductor Corp."
+"Driver Version:","6.0.9876.1"
+"Driver Date:","19-Aug-2025"
+"DeviceInstanceId","HDAUDIO\FUNC_01&VEN_10EC&DEV_0897&SUBSYS_103C8B26&REV_1004\4&1A2C7ABE&0&0001"
+
+Network
+
+
+RealTek Semiconductor RTL8168/8111 PCI-E Gigabit Ethernet NIC
+
+"Network Card:","RealTek Semiconductor RTL8168/8111 PCI-E Gigabit Ethernet NIC"
+"Vendor Description:","Realtek PCIe GbE Family Controller"
+"MAC Address:","24-FB-E3-3F-96-83"
+"Maximum Link Speed:","1 Gbps"
+"Current Link Speed:","1 Gbps"
+"Transmit Buffer Size:","193792 Bytes"
+"Receive Buffer Size:","1550336 Bytes"
+"Hardware ID:","PCI\VEN_10EC&DEV_8168&SUBSYS_8B26103C&REV_15"
+"Driver Manufacturer:","Realtek"
+"Driver Description:","Realtek PCIe GbE Family Controller"
+"Driver Provider:","Realtek"
+"Driver Version:","10.73.815.2024"
+"Driver Date:","15-Aug-2024"
+"DeviceInstanceId","PCI\VEN_10EC&DEV_8168&SUBSYS_8B26103C&REV_15\01000000684CE00000"
+"Location Paths","PCIROOT(0)#PCI(1C00)#PCI(0000)"
+
+RealTek Semiconductor RTL8852BE WiFi 6 802.11ax PCIe Adapter
+
+"Network Card:","RealTek Semiconductor RTL8852BE WiFi 6 802.11ax PCIe Adapter"
+"Vendor Description:","Unknown"
+"MAC Address:","Unknown"
+"Current Link Speed:","Unknown"
+"Transmit Buffer Size:","Unknown"
+"Receive Buffer Size:","Unknown"
+"Hardware ID:","PCI\VEN_10EC&DEV_B852&SUBSYS_88E3103C&REV_00"
+"Driver Manufacturer:","Realtek Semiconductor Corp."
+"Driver Description:","Realtek RTL8852BE WiFi 6 802.11ax PCIe Adapter"
+"Driver Provider:","Realtek Semiconductor Corp."
+"Driver Version:","6001.15.161.0"
+"Driver Date:","23-Sep-2025"
+"DeviceInstanceId","PCI\VEN_10EC&DEV_B852&SUBSYS_88E3103C&REV_00\00E04CFFFE88520100"
+"Location Paths","PCIROOT(0)#PCI(1C07)#PCI(0000)"
+
+Ports
+
+
+Serial Ports
+
+
+COM1
+
+
+USB
+
+
+Intel(R) USB 3.20 eXtensible Host Controller - 1.20 (Microsoft)
+
+
+Root Hub
+
+
+[Port1] : No Device Connected
+
+
+[Port2] : No Device Connected
+
+
+[Port3] : No Device Connected
+
+
+[Port4] : HP, PID=584A
+
+"Device Manufacturer:","PixArt"
+"Product Name:","HP 125 USB Optical Mouse"
+"Serial Number:","N/A"
+"USB Version Supported:","2.00"
+"USB Speed Capable:","USB 2.0 High-speed"
+"USB Speed Connected:","USB 1.1 Low-speed"
+"Maximum Current:","100 mA"
+"Driver Description:","USB Input Device"
+"Hardware ID:","USB\VID_03F0&PID_584A"
+"Driver Manufacturer:","Microsoft"
+"Driver Description:","USB Input Device"
+"Driver Provider:","Microsoft"
+"Driver Version:","10.0.26100.8328"
+"Driver Date:","21-Jun-2006"
+"DeviceInstanceId","USB\VID_03F0&PID_584A\5&39F2709E&0&4"
+"Location Paths","PCIROOT(0)#PCI(1400)#USBROOT(0)#USB(4)"
+
+[Port5] : No Device Connected
+
+
+[Port6] : No Device Connected
+
+
+[Port7] : No Device Connected
+
+
+[Port8] : No Device Connected
+
+
+[Port9] : HP, PID=564A
+
+"Device Manufacturer:","LITEON Technology Corp"
+"Product Name:","HP 125 Wired Keyboard"
+"Serial Number:","N/A"
+"USB Version Supported:","1.10"
+"USB Speed Capable:","USB 1.1 Low-speed"
+"USB Speed Connected:","USB 1.1 Low-speed"
+"Maximum Current:","100 mA"
+"Driver Description:","USB Composite Device"
+"Hardware ID:","USB\VID_03F0&PID_564A"
+"Driver Manufacturer:","Microsoft"
+"Driver Description:","USB Composite Device"
+"Driver Provider:","Microsoft"
+"Driver Version:","10.0.26100.8328"
+"Driver Date:","21-Jun-2006"
+"DeviceInstanceId","USB\VID_03F0&PID_564A\5&39F2709E&0&9"
+"Location Paths","PCIROOT(0)#PCI(1400)#USBROOT(0)#USB(9)"
+
+[Port10] : No Device Connected
+
+
+[Port11] : No Device Connected
+
+
+[Port12] : No Device Connected
+
+
+[Port13] : No Device Connected
+
+
+[Port14] : Realtek Semiconductor, PID=B85C
+
+"Device Manufacturer:","Realtek Semiconductor"
+"Product Name:","Realtek Semiconductor, PID=B85C"
+"Serial Number:","-"
+"USB Version Supported:","1.00"
+"USB Speed Capable:","USB 1.1 Full-speed"
+"USB Speed Connected:","USB 1.1 Full-speed"
+"Maximum Current:","500 mA"
+"Driver Description:","Realtek Wireless Bluetooth Adapter"
+"Hardware ID:","USB\VID_0BDA&PID_B85C"
+"Driver Manufacturer:","Realtek Semiconductor Corp."
+"Driver Description:","Realtek Wireless Bluetooth Adapter"
+"Driver Provider:","Realtek Semiconductor Corp."
+"Driver Version:","18.4024.2503.2700"
+"Driver Date:","27-Mar-2025"
+"DeviceInstanceId","USB\VID_0BDA&PID_B85C\00E04C000001"
+"Location Paths","PCIROOT(0)#PCI(1400)#USBROOT(0)#USB(14)"
+
+[Port15] : No Device Connected
+
+
+[Port16] : No Device Connected
+
+
+[Port17] : No Device Connected
+
+
+[Port18] : No Device Connected
+
+
+[Port19] : No Device Connected
+
+
+[Port20] : No Device Connected
+
+
+[Port21] : No Device Connected
+
+
+[Port22] : No Device Connected
+
+
+[Port23] : No Device Connected
+
+
+[Port24] : No Device Connected
+
+
+[Port25] : No Device Connected
+
+
+[Port26] : No Device Connected
+

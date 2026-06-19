@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graphify Dashboard</title>
+    <!-- Import Inter and Outfit Fonts from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo-area">
+                <span class="logo-icon">🔮</span>
+                <span class="logo-text">Graphify</span>
+            </div>
+            <nav class="nav-menu">
+                <button class="nav-item active" data-tab="build">
+                    <span class="nav-icon">🏗️</span> Build & Update
+                </button>
+                <button class="nav-item" data-tab="query">
+                    <span class="nav-icon">💬</span> Query & Ask
+                </button>
+                <button class="nav-item" data-tab="settings">
+                    <span class="nav-icon">⚙️</span> Settings
+                </button>
+            </nav>
+            <div class="sidebar-footer">
+                <p>Status: <span id="status-badge" class="badge idle">Idle</span></p>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Tab: Build & Update -->
+            <section id="tab-build" class="tab-pane active">
+                <div class="header-section">
+                    <h1>Build &amp; Update Graph</h1>
+                    <p class="subtitle">วิเคราะห์โครงสร้างโค้ด ความสัมพันธ์ และจัดการโมดูลต่างๆ ในโปรเจกต์ของคุณ</p>
+                </div>
+
+                <div class="card card-form">
+                    <div class="form-row">
+                        <div class="form-group flex-2">
+                            <label for="project-path">โฟลเดอร์โปรเจกต์ที่ต้องการวิเคราะห์ (Path)</label>
+                            <div class="input-with-button">
+                                <input type="text" id="project-path" placeholder="เช่น PTDMS หรือ C:\Users\..." value="PTDMS">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="backend-select">LLM Backend</label>
+                            <select id="backend-select">
+                                <option value="gemini" selected>Google Gemini</option>
+                                <option value="kimi">Kimi Code</option>
+                                <option value="claude">Anthropic Claude</option>
+                                <option value="openai">OpenAI</option>
+                                <option value="ollama">Ollama (Local)</option>
+                                <option value="bedrock">AWS Bedrock</option>
+                                <option value="claude-cli">Claude Code CLI</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="actions-row">
+                        <button id="btn-extract" class="btn btn-primary">
+                            🚀 Run full Extract
+                        </button>
+                        <button id="btn-update" class="btn btn-secondary">
+                            ⚡ Run Quick Update
+                        </button>
+                        <button id="btn-cluster" class="btn btn-secondary">
+                            🎯 Cluster &amp; Create HTML
+                        </button>
+                        <button id="btn-label" class="btn btn-accent">
+                            🏷️ Label Communities
+                        </button>
+                        <button id="btn-callflow" class="btn btn-secondary">
+                            🧬 Generate Callflow
+                        </button>
+                        <button id="btn-cancel" class="btn btn-danger hidden">
+                            ⛔ Cancel
+                        </button>
+                    </div>
+
+                    <!-- Progress Bar -->
+                    <div id="progress-wrap" class="progress-wrap hidden">
+                        <div class="progress-bar-track">
+                            <div id="progress-bar-fill" class="progress-bar-fill"></div>
+                        </div>
+                        <div class="progress-info">
+                            <span id="progress-label">กำลังประมวลผล...</span>
+                            <span id="progress-count"></span>
+                        </div>
+                    </div>
+
+                    <!-- Commands Reference (Help) Inside Build Tab -->
+                    <div style="margin-top: 32px;">
+                        <h2 style="font-family: var(--font-heading); font-size: 18px; font-weight: 600; margin-bottom: 20px; color: #ffffff;">📖 คู่มือการใช้งานคำสั่ง CLI (Commands Reference)</h2>
+                        
+                        <!-- Category: Build & Extract -->
+                        <div class="card card-form" style="margin-bottom: 20px;">
+                            <h3 style="font-size: 14px; color: #ffffff; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">🏗️ คำสั่งสร้างและจัดการกราฟ (Build &amp; Extract)</h3>
+                            <table class="help-table">
+                                <thead>
+                                    <tr>
+                                        <th>คำสั่ง (Command)</th>
+                                        <th>คำอธิบายเหตุผลและการใช้งาน</th>
+                                        <th>การดำเนินการ</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><code>/graphify .</code></td>
+                                        <td>สร้างกราฟความสัมพันธ์ชุดใหม่สำหรับโฟลเดอร์ปัจจุบันตั้งแต่เริ่มต้น</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="extract" data-args='["extract", "."]'>🏃 Run</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>/graphify ./docs --update</code></td>
+                                        <td>อัปเดตแบบรวดเร็ว (Quick Update) ดึงข้อมูลเฉพาะเอกสารหรือไฟล์ที่แก้ไขในโฟลเดอร์ docs ช่วยประหยัดเวลาและค่า API Token</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="update" data-args='["update", "{path}"]' data-prompts='{"{path}": "ระบุโฟลเดอร์หรือไฟล์ที่ต้องการอัปเดต (เช่น ./docs)"}'>🏃 Run</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>/graphify . --cluster-only</code></td>
+                                        <td>คำนวณและจัดกลุ่มความสัมพันธ์ของชุมชนใหม่โดยข้ามขั้นตอนการวิเคราะห์ไฟล์ซ้ำ ใช้ในกรณีปรับเกณฑ์การแบ่งกลุ่มโครงสร้างโค้ด</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="cluster-only" data-args='["cluster-only", "."]'>🏃 Run</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>/graphify . --cluster-only --resolution 1.5</code></td>
+                                        <td>จัดโครงสร้างชุมชนของโค้ดให้ละเอียดขึ้น (สเกลย่อยลงเพื่อตรวจจับ module ขนาดเล็กอย่างประณีต)</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="cluster-only-res" data-args='["cluster-only", ".", "--resolution", "{resolution}"]' data-prompts='{"{resolution}": "ความละเอียดชุมชน (Resolution เช่น 1.5)"}'>🏃 Run</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>/graphify . --cluster-only --exclude-hubs 99</code></td>
+                                        <td>กรองตัวแปรหรือฟังก์ชันที่เป็นจุดร่วมหลัก (Super-hubs) เช่น util ทั่วไป ออกจากการจัดอันดับคลาสแกนหลัก (God nodes) เพื่อผลวิเคราะห์ที่แม่นยำขึ้น</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="cluster-only-hubs" data-args='["cluster-only", ".", "--exclude-hubs", "{exclude_hubs}"]' data-prompts='{"{exclude_hubs}": "เปอร์เซ็นต์ไทล์สำหรับกรองฟังก์ชันจุดร่วมหลัก (เช่น 99)"}'>🏃 Run</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>/graphify . --no-viz</code></td>
+                                        <td>ข้ามการสร้างไฟล์แสดงโครงสร้างแบบ HTML (graph.html) เพื่อความรวดเร็วในการส่งออกเฉพาะรายงานสรุปและ JSON</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="extract-no-viz" data-args='["extract", ".", "--no-viz"]'>🏃 Run</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>/graphify . --wiki</code></td>
+                                        <td>สร้างคู่มือหรือสารานุกรมระบบ (Markdown Wiki) อัตโนมัติขึ้นมาจากข้อมูลกราฟความสัมพันธ์</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="export-wiki" data-args='["export", "wiki"]'>🏃 Run</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>graphify export callflow-html</code></td>
+                                        <td>ส่งออกแผนภาพการไหลของคำสั่งสถาปัตยกรรม (Call-flow HTML via Mermaid.js) โดยสามารถรันอัตโนมัติทุกครั้งที่ git commit ได้ผ่าน git hook</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="export-callflow" data-args='["export", "callflow-html"]'>🏃 Run</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Category: Query & Ask -->
+                        <div class="card card-form" style="margin-bottom: 20px;">
+                            <h3 style="font-size: 14px; color: #ffffff; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">💬 คำสั่งสืบค้นและวิเคราะห์กราฟ (Query &amp; Ask)</h3>
+                            <table class="help-table">
+                                <thead>
+                                    <tr>
+                                        <th>คำสั่ง (Command)</th>
+                                        <th>คำอธิบายเหตุผลและการใช้งาน</th>
+                                        <th>การดำเนินการ</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><code>/graphify query "what connects auth to the database?"</code></td>
+                                        <td>ส่งคำถามให้ AI สืบค้นหาจุดเชื่อมโยงหรือทางผ่านของโค้ดจากระบบตรวจสอบสิทธิ์ไปยังฐานข้อมูล</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="query" data-args='["query", "{query}", "--graph", "graphify-out/graph.json"]' data-prompts='{"{query}": "ระบุคำถามสืบค้นความเชื่อมโยงในโค้ด (เช่น what connects auth to the database?)"}'>🏃 Run</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>/graphify path "UserService" "DatabasePool"</code></td>
+                                        <td>สืบค้นและแจกแจงเส้นทางการเรียกใช้งานโค้ด (Call path) ทั้งหมดที่เป็นไปได้จาก UserService ไปยัง DatabasePool</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="path" data-args='["path", "{start}", "{end}", "--graph", "graphify-out/graph.json"]' data-prompts='{"{start}": "ระบุชื่อคลาส/ฟังก์ชันเริ่มต้น", "{end}": "ระบุชื่อคลาส/ฟังก์ชันปลายทาง"}'>🏃 Run</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>/graphify explain "RateLimiter"</code></td>
+                                        <td>ให้ AI เจาะลึกอธิบายหลักการทำงานและหน้าที่รับผิดชอบของโมดูลหรือฟังก์ชัน RateLimiter พร้อมคลาสที่เกี่ยวข้อง</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="explain" data-args='["explain", "{node}", "--graph", "graphify-out/graph.json"]' data-prompts='{"{node}": "ระบุชื่อโมดูล/ฟังก์ชันที่ต้องการให้อธิบาย (เช่น RateLimiter)"}'>🏃 Run</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Category: External Sources & Integrations -->
+                        <div class="card card-form" style="margin-bottom: 20px;">
+                            <h3 style="font-size: 14px; color: #ffffff; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">➕ การเชื่อมโยงแหล่งข้อมูลภายนอกและคำสั่งเสริม (Add &amp; Utilities)</h3>
+                            <table class="help-table">
+                                <thead>
+                                    <tr>
+                                        <th>คำสั่ง (Command)</th>
+                                        <th>คำอธิบายเหตุผลและการใช้งาน</th>
+                                        <th>การดำเนินการ</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><code>/graphify add https://arxiv.org/abs/1706.03762</code></td>
+                                        <td>ดึงเนื้อหาเชิงลึกจากลิงก์เอกสารเปเปอร์ภายนอก (เช่น Arxiv) เพื่อนำมาประมวลผลต่อเติมเข้าไปในฐานความรู้ของกราฟ</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="add" data-args='["add", "{url}"]' data-prompts='{"{url}": "ระบุ URL ของเอกสาร/เปเปอร์ (เช่น https://arxiv.org/...)"}'>🏃 Run</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>/graphify add &lt;youtube-url&gt;</code></td>
+                                        <td>ถอดเสียงพูดในวิดีโอ YouTube เป็นข้อความ (Transcribe) และนำมาวิเคราะห์บันทึกเพิ่มลงในกราฟเพื่อความครอบคลุม</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="add-youtube" data-args='["add", "{youtube_url}"]' data-prompts='{"{youtube_url}": "ระบุ URL วิดีโอ YouTube ที่ต้องการถอดเสียง"}'>🏃 Run</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>graphify hook install</code></td>
+                                        <td>ติดตั้ง Git Commit Hook เพื่อให้ระบบคอมไพล์และอัปเดตโครงสร้างกราฟโดยอัตโนมัติเมื่อเกิดการ commit โค้ดใหม่</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="hook-install" data-args='["hook", "install"]'>🏃 Run</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>graphify merge-graphs a.json b.json</code></td>
+                                        <td>รวมไฟล์กราฟผลลัพธ์สองตัวจากต่างสาขาหรือโปรเจกต์ (a.json และ b.json) เข้าด้วยกันเป็นชุดเดียว</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="merge-graphs" data-args='["merge-graphs", "{g1}", "{g2}"]' data-prompts='{"{g1}": "ระบุพาธไฟล์กราฟตัวแรก (เช่น a.json)", "{g2}": "ระบุพาธไฟล์กราฟตัวที่สอง (เช่น b.json)"}'>🏃 Run</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Category: PR Management -->
+                        <div class="card card-form" style="margin-bottom: 20px;">
+                            <h3 style="font-size: 14px; color: #ffffff; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">🔀 การจัดการ Pull Request (PR Analysis Dashboard)</h3>
+                            <table class="help-table">
+                                <thead>
+                                    <tr>
+                                        <th>คำสั่ง (Command)</th>
+                                        <th>คำอธิบายเหตุผลและการใช้งาน</th>
+                                        <th>การดำเนินการ</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><code>graphify prs</code></td>
+                                        <td>เปิดแดชบอร์ดตรวจสอบ Pull Request แสดงผลสถานะการตรวจสอบ (CI), ผลการรีวิว และแมปพื้นที่โค้ดที่เปลี่ยนแปลง</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="prs" data-args='["prs"]'>🏃 Run</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>graphify prs 42</code></td>
+                                        <td>เจาะลึกเฉพาะ Pull Request หมายเลข 42 เพื่อระบุผลกระทบที่อาจเกิดกับจุดอื่น ๆ ในโปรเจกต์ผ่านกราฟ</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="prs-num" data-args='["prs", "{pr_number}"]' data-prompts='{"{pr_number}": "ระบุหมายเลข Pull Request (เช่น 42)"}'>🏃 Run</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>graphify prs --triage</code></td>
+                                        <td>ให้ AI ช่วยคัดกรองและประเมินจัดระดับความสำคัญของคิวการรีวิว PR ทั้งหมดเพื่อเพิ่มประสิทธิภาพในทีม</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="prs-triage" data-args='["prs", "--triage"]'>🏃 Run</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>graphify prs --conflicts</code></td>
+                                        <td>ตรวจหาความเสี่ยงในการชนกันของโค้ดเมื่อ merge (PRs sharing graph communities) โดยเตือนล่วงหน้าหากแก้โค้ดในชุมชนเดียวกัน</td>
+                                        <td><button class="btn btn-sm btn-accent btn-run-cmd" data-cmd="prs-conflicts" data-args='["prs", "--conflicts"]'>🏃 Run</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab: Query & Ask -->
+            <section id="tab-query" class="tab-pane">
+                <div class="header-section">
+                    <h1>Query &amp; Ask</h1>
+                    <p class="subtitle">สืบค้นความเชื่อมโยง ค้นหาเส้นทางโค้ด หรือให้ AI อธิบายระบบจากกราฟความสัมพันธ์</p>
+                </div>
+
+                <div class="card card-form">
+                    <div class="form-group">
+                        <label for="query-type">ประเภทการสืบค้น</label>
+                        <div class="radio-group">
+                            <label class="radio-container">
+                                <input type="radio" name="query-action" value="query" checked>
+                                <span class="radiomark"></span>
+                                Query (ถามคำถามทั่วไป)
+                            </label>
+                            <label class="radio-container">
+                                <input type="radio" name="query-action" value="path">
+                                <span class="radiomark"></span>
+                                Path (ค้นหาเส้นเชื่อมระหว่าง 2 จุด)
+                            </label>
+                            <label class="radio-container">
+                                <input type="radio" name="query-action" value="explain">
+                                <span class="radiomark"></span>
+                                Explain (อธิบายเจาะจงฟังก์ชัน)
+                            </label>
+                        </div>
+                    </div>
+
+                    <div id="query-inputs-wrapper">
+                        <!-- Dynamic input based on selection -->
+                        <div class="form-group" id="input-query-text">
+                            <label for="query-text">คำถาม หรือ หัวข้อที่ต้องการถามเกี่ยวกับโค้ด</label>
+                            <input type="text" id="query-text" placeholder="เช่น ระบบล็อกอินทำงานอย่างไร หรือ supabase เชื่อมโยงกับฟังก์ชันไหนบ้าง">
+                        </div>
+                        
+                        <div class="form-row hidden" id="inputs-path">
+                            <div class="form-group">
+                                <label for="path-start">จุดเริ่มต้น (Node Start)</label>
+                                <input type="text" id="path-start" placeholder="เช่น LoginPage.tsx หรือ env.ts">
+                            </div>
+                            <div class="form-group">
+                                <label for="path-end">จุดสิ้นสุด (Node End)</label>
+                                <input type="text" id="path-end" placeholder="เช่น supabase หรือ db">
+                            </div>
+                        </div>
+
+                        <div class="form-group hidden" id="input-explain-node">
+                            <label for="explain-node">ชื่อฟังก์ชัน / คลาส / ตาราง ที่ต้องการให้อธิบาย</label>
+                            <input type="text" id="explain-node" placeholder="เช่น Training Service หรือ profiles">
+                        </div>
+                    </div>
+
+                    <div class="actions-row">
+                        <button id="btn-run-query" class="btn btn-primary">🔍 Execute Query</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab: Settings -->
+            <section id="tab-settings" class="tab-pane">
+                <div class="header-section">
+                    <h1>Settings</h1>
+                    <p class="subtitle">จัดการตัวแปรสภาพแวดล้อม และระบบคีย์ความปลอดภัยสำหรับการวิเคราะห์โค้ด</p>
+                </div>
+
+                <div class="card card-form">
+                    <h2>API Keys Settings</h2>
+                    <p class="subtitle" style="margin-bottom: 20px;">คีย์ความปลอดภัยทั้งหมดจะถูกจัดเก็บในไฟล์ <code>.env</code> โดยอัตโนมัติ</p>
+                    
+                    <div class="form-row">
+                        <div class="form-group" style="flex: 1;">
+                            <label for="env-key-select">เลือกประเภท API Key</label>
+                            <select id="env-key-select">
+                                <option value="GEMINI_API_KEY">GEMINI_API_KEY (Google Gemini)</option>
+                                <option value="MOONSHOT_API_KEY">MOONSHOT_API_KEY (Kimi Code)</option>
+                                <option value="ANTHROPIC_API_KEY">ANTHROPIC_API_KEY (Anthropic Claude)</option>
+                                <option value="OPENAI_API_KEY">OPENAI_API_KEY (OpenAI)</option>
+                                <option value="DEEPSEEK_API_KEY">DEEPSEEK_API_KEY (DeepSeek)</option>
+                                <option value="AWS_ACCESS_KEY_ID">AWS_ACCESS_KEY_ID (AWS Bedrock ID)</option>
+                                <option value="AWS_SECRET_ACCESS_KEY">AWS_SECRET_ACCESS_KEY (AWS Bedrock Secret)</option>
+                                <option value="AWS_REGION">AWS_REGION (AWS Bedrock Region)</option>
+                                <option value="OLLAMA_API_KEY">OLLAMA_API_KEY (Ollama Local)</option>
+                            </select>
+                        </div>
+                        <div class="form-group" style="flex: 2;">
+                            <label for="env-key-value">ค่าของ API Key / Value</label>
+                            <div class="input-with-button">
+                                <input type="password" id="env-key-value" placeholder="กรอก API Key หรือค่าคอนฟิกูเรชันตรงนี้...">
+                                <button id="btn-save-key" class="btn btn-primary">💾 Save Key</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 24px;">
+                        <h3 style="font-size: 14px; color: #ffffff; margin-bottom: 12px;">🔑 รายการ API Key ที่ตั้งค่าไว้ในไฟล์ .env:</h3>
+                        <div id="api-keys-list-container" class="api-keys-list-container">
+                            <!-- Populated by JS -->
+                            <div style="color: var(--text-muted); font-size: 13px;">กำลังตรวจสอบคีย์...</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <!-- Command Preview Area -->
+            <div class="card card-command">
+                <h3>Command Preview</h3>
+                <div class="command-box">
+                    <code id="command-text">python -m graphify ...</code>
+                </div>
+            </div>
+
+            <!-- Terminal Output Area -->
+            <div class="card card-terminal">
+                <div class="terminal-header">
+                    <span class="terminal-title">🖥️ Console Output</span>
+                    <div class="terminal-actions">
+                        <button id="btn-open-html" class="btn btn-sm btn-accent">📊 Open graph.html</button>
+                        <button id="btn-open-callflow" class="btn btn-sm btn-accent">🧬 Open Callflow</button>
+                        <button id="btn-clear-console" class="btn btn-sm btn-secondary">🧹 Clear Console</button>
+                    </div>
+                </div>
+                <div class="terminal-body">
+                    <pre id="console-output">ยินดีต้อนรับสู่ Graphify GUI Dashboard! เลือกโฟลเดอร์โปรเจกต์และกดปุ่มด้านบนเพื่อเริ่มต้น</pre>
+                </div>
+            </div>
+        </main>
+    </div>
+    <!-- Result Modal Overlay -->
+    <div id="result-modal-overlay" class="modal-overlay hidden">
+        <div class="modal-container">
+            <div class="modal-icon" id="modal-icon">✅</div>
+            <h2 class="modal-title" id="modal-title">สำเร็จ!</h2>
+            <p class="modal-message" id="modal-message">คำสั่งทำงานเสร็จสมบูรณ์</p>
+            <div class="modal-details" id="modal-details"></div>
+            <button id="btn-modal-close" class="btn btn-primary modal-close-btn">ปิด</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
